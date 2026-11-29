@@ -76,9 +76,24 @@ jobs:
           set -euo pipefail
           stage=$(mktemp -d)
           (cd "$stage" && time stdbuf -oL "$GENERATOR")
-          time python3 Tools/HKWayDataGenerator/validate_weekly_dataset.py Dataset "$stage/Output"
+          mv "$stage/Output" "$stage/Dataset"
+          (cd "$stage" && time stdbuf -oL "$GENERATOR" --stage-gmb-update)
+          output="$stage/GMBUpdate"
+          # Retain the primary generator's version and fare metadata.
+          cp "$stage/Dataset/dataset_info.json" "$output/dataset_info.json"
+          cp Dataset/journey_shapes.json "$output/journey_shapes.json"
+          time python3 Tools/HKWayDataGenerator/prepare_weekly_dataset.py Dataset "$output"
+          time python3 Tools/HKWayDataGenerator/validate_weekly_dataset.py Dataset "$output"
+          (
+            cd "$output"
+            export LC_ALL=C
+            sha256sum dataset_info.json journey_shapes.json journey_stops.json \
+              journeys.json operator_stop_references.json operators.json routes.json schedules.json stops.json \
+              > SHA256SUMS
+            sha256sum -c SHA256SUMS
+          )
           echo 'FULL SUCCESS: combined staged dataset validated.'
-          printf 'output=%s/Output\n' "$stage" >> "$GITHUB_OUTPUT"
+          printf 'output=%s\n' "$output" >> "$GITHUB_OUTPUT"
 
       - name: Save verified CTB stop history
         if: ${{ !cancelled() && (steps.dataset.outcome == 'success' || steps.dataset.outcome == 'failure') }}
@@ -92,26 +107,30 @@ jobs:
           STAGED_DATASET: ${{ steps.dataset.outputs.output }}
         run: |
           set -euo pipefail
-          for name in operators routes journeys journey_stops stops schedules operator_stop_references dataset_info; do
+          for name in operators routes journeys journey_stops stops schedules operator_stop_references dataset_info journey_shapes; do
             cp "$STAGED_DATASET/$name.json" "Dataset/$name.json"
           done
+          cp "$STAGED_DATASET/SHA256SUMS" Dataset/SHA256SUMS
+          (cd Dataset && sha256sum -c SHA256SUMS)
 
       - name: Commit only a changed dataset
         id: publication
         run: |
           set -euo pipefail
-          if git diff --quiet -- Dataset; then
-            echo 'No dataset changes to publish.'
-            exit 0
-          fi
           git config user.name 'HK Way Dataset Bot'
           git config user.email 'actions@github.com'
-          files=(operators routes journeys journey_stops stops schedules operator_stop_references dataset_info)
-          for file in "${files[@]}"; do git add -- "Dataset/$file.json"; done
-          allowed=$(for file in "${files[@]}"; do printf "Dataset/%s.json\n" "$file"; done)
+          files=(Dataset/operators.json Dataset/routes.json Dataset/journeys.json Dataset/journey_stops.json
+                 Dataset/stops.json Dataset/schedules.json Dataset/operator_stop_references.json
+                 Dataset/dataset_info.json Dataset/journey_shapes.json Dataset/SHA256SUMS)
+          git add -- "${files[@]}"
+          allowed=$(printf '%s\n' "${files[@]}")
           while IFS= read -r -d '' path; do
             grep -Fxq -- "$path" <<< "$allowed" || { echo "Unexpected staged path"; exit 1; }
           done < <(git diff --cached --name-only --no-renames -z)
+          if git diff --cached --quiet; then
+            echo 'No dataset changes to publish.'
+            exit 0
+          fi
           git commit -m 'Update weekly transport dataset'
           echo "changed=true" >> "$GITHUB_OUTPUT"
 

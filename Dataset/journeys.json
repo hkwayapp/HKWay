@@ -208,54 +208,6 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 2760,
-    "destinationStopId" : "176",
-    "direction" : "1",
-    "id" : "1000014-1",
-    "originStopId" : "6690",
-    "routeId" : "1000014",
-    "scheduledDurationMinutes" : 77,
-    "sectionFareTiers" : [
-      {
-        "boardingStopSequence" : 12,
-        "fareCents" : 1310
-      },
-      {
-        "boardingStopSequence" : 13,
-        "fareCents" : 1060
-      },
-      {
-        "boardingStopSequence" : 16,
-        "fareCents" : 560
-      }
-    ],
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 2760,
-    "destinationStopId" : "6690",
-    "direction" : "2",
-    "id" : "1000014-2",
-    "originStopId" : "176",
-    "routeId" : "1000014",
-    "scheduledDurationMinutes" : 77,
-    "sectionFareTiers" : [
-      {
-        "boardingStopSequence" : 14,
-        "fareCents" : 1950
-      },
-      {
-        "boardingStopSequence" : 15,
-        "fareCents" : 1240
-      },
-      {
-        "boardingStopSequence" : 16,
-        "fareCents" : 660
-      }
-    ],
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 2030,
     "destinationStopId" : "176",
     "direction" : "1",
@@ -378,26 +330,6 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 2900,
-    "destinationStopId" : "10000034",
-    "direction" : "1",
-    "id" : "1000023-1",
-    "originStopId" : "12409",
-    "routeId" : "1000023",
-    "scheduledDurationMinutes" : 96,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 2900,
-    "destinationStopId" : "12409",
-    "direction" : "2",
-    "id" : "1000023-2",
-    "originStopId" : "929",
-    "routeId" : "1000023",
-    "scheduledDurationMinutes" : 96,
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 1040,
     "destinationStopId" : "847",
     "direction" : "1",
@@ -450,7 +382,7 @@
     "id" : "1000026-1",
     "originStopId" : "10000041",
     "routeId" : "1000026",
-    "scheduledDurationMinutes" : 83,
+    "scheduledDurationMinutes" : 85,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -470,7 +402,7 @@
     "id" : "1000026-2",
     "originStopId" : "12505",
     "routeId" : "1000026",
-    "scheduledDurationMinutes" : 83,
+    "scheduledDurationMinutes" : 85,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -822,6 +754,16 @@
     "serviceType" : "T"
   },
   {
+    "adultFullFareCents" : 660,
+    "destinationStopId" : "483",
+    "direction" : "1",
+    "id" : "1000051-1",
+    "originStopId" : "1441",
+    "routeId" : "1000051",
+    "scheduledDurationMinutes" : 29,
+    "serviceType" : "T"
+  },
+  {
     "adultFullFareCents" : 2820,
     "destinationStopId" : "149",
     "direction" : "1",
@@ -903,7 +845,7 @@
   },
   {
     "adultFullFareCents" : 780,
-    "destinationStopId" : "13280",
+    "destinationStopId" : "10000416",
     "direction" : "1",
     "id" : "1000059-1",
     "originStopId" : "739",
@@ -916,7 +858,7 @@
     "destinationStopId" : "739",
     "direction" : "2",
     "id" : "1000059-2",
-    "originStopId" : "13280",
+    "originStopId" : "10000415",
     "routeId" : "1000059",
     "scheduledDurationMinutes" : 52,
     "serviceType" : "T"
@@ -1133,7 +1075,7 @@
     "id" : "1000074-1",
     "originStopId" : "1334",
     "routeId" : "1000074",
-    "scheduledDurationMinutes" : 91,
+    "scheduledDurationMinutes" : 140,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -1157,7 +1099,7 @@
     "id" : "1000074-2",
     "originStopId" : "10000231",
     "routeId" : "1000074",
-    "scheduledDurationMinutes" : 91,
+    "scheduledDurationMinutes" : 140,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -1301,7 +1243,7 @@
     "id" : "1000082-1",
     "originStopId" : "10006",
     "routeId" : "1000082",
-    "scheduledDurationMinutes" : 65,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 22,
@@ -1663,7 +1605,7 @@
     "id" : "1000116-1",
     "originStopId" : "6154",
     "routeId" : "1000116",
-    "scheduledDurationMinutes" : 52,
+    "scheduledDurationMinutes" : 54,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -1740,7 +1682,7 @@
   },
   {
     "adultFullFareCents" : 510,
-    "destinationStopId" : "6630",
+    "destinationStopId" : "10000378",
     "direction" : "1",
     "id" : "1000149-1",
     "originStopId" : "6585",
@@ -1969,7 +1911,7 @@
     "id" : "1000200-1",
     "originStopId" : "6625",
     "routeId" : "1000200",
-    "scheduledDurationMinutes" : 41,
+    "scheduledDurationMinutes" : 42,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -1989,7 +1931,7 @@
     "id" : "1000200-2",
     "originStopId" : "12393",
     "routeId" : "1000200",
-    "scheduledDurationMinutes" : 41,
+    "scheduledDurationMinutes" : 42,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -2009,7 +1951,7 @@
     "id" : "1000201-1",
     "originStopId" : "712",
     "routeId" : "1000201",
-    "scheduledDurationMinutes" : 18,
+    "scheduledDurationMinutes" : 19,
     "serviceType" : "T"
   },
   {
@@ -2435,7 +2377,7 @@
     "id" : "1000231-1",
     "originStopId" : "9905",
     "routeId" : "1000231",
-    "scheduledDurationMinutes" : 81,
+    "scheduledDurationMinutes" : 75,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -2451,7 +2393,7 @@
     "id" : "1000231-2",
     "originStopId" : "13341",
     "routeId" : "1000231",
-    "scheduledDurationMinutes" : 81,
+    "scheduledDurationMinutes" : 75,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -2611,7 +2553,7 @@
     "id" : "1000240-1",
     "originStopId" : "10000204",
     "routeId" : "1000240",
-    "scheduledDurationMinutes" : 85,
+    "scheduledDurationMinutes" : 92,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -2645,33 +2587,13 @@
     "serviceType" : "R"
   },
   {
-    "adultFullFareCents" : 1080,
-    "destinationStopId" : "13393",
-    "direction" : "1",
-    "id" : "1000242-1",
-    "originStopId" : "9839",
-    "routeId" : "1000242",
-    "scheduledDurationMinutes" : 59,
-    "serviceType" : "R"
-  },
-  {
-    "adultFullFareCents" : 1080,
-    "destinationStopId" : "9839",
-    "direction" : "2",
-    "id" : "1000242-2",
-    "originStopId" : "13393",
-    "routeId" : "1000242",
-    "scheduledDurationMinutes" : 59,
-    "serviceType" : "R"
-  },
-  {
     "adultFullFareCents" : 1770,
     "destinationStopId" : "4246",
     "direction" : "1",
     "id" : "1000243-1",
     "originStopId" : "10000011",
     "routeId" : "1000243",
-    "scheduledDurationMinutes" : 78,
+    "scheduledDurationMinutes" : 95,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -2691,7 +2613,7 @@
     "id" : "1000243-2",
     "originStopId" : "4246",
     "routeId" : "1000243",
-    "scheduledDurationMinutes" : 78,
+    "scheduledDurationMinutes" : 95,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -2715,7 +2637,7 @@
     "id" : "1000244-1",
     "originStopId" : "10000011",
     "routeId" : "1000244",
-    "scheduledDurationMinutes" : 80,
+    "scheduledDurationMinutes" : 95,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -2735,7 +2657,7 @@
     "id" : "1000244-2",
     "originStopId" : "13387",
     "routeId" : "1000244",
-    "scheduledDurationMinutes" : 80,
+    "scheduledDurationMinutes" : 95,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -2759,7 +2681,7 @@
     "id" : "1000245-1",
     "originStopId" : "10000011",
     "routeId" : "1000245",
-    "scheduledDurationMinutes" : 48,
+    "scheduledDurationMinutes" : 49,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -2775,7 +2697,7 @@
     "id" : "1000245-2",
     "originStopId" : "6609",
     "routeId" : "1000245",
-    "scheduledDurationMinutes" : 48,
+    "scheduledDurationMinutes" : 49,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -2839,7 +2761,7 @@
     "id" : "1000249-1",
     "originStopId" : "1231",
     "routeId" : "1000249",
-    "scheduledDurationMinutes" : 58,
+    "scheduledDurationMinutes" : 61,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -2860,54 +2782,6 @@
     "routeId" : "1000250",
     "scheduledDurationMinutes" : 22,
     "serviceType" : "R"
-  },
-  {
-    "adultFullFareCents" : 2760,
-    "destinationStopId" : "1546",
-    "direction" : "1",
-    "id" : "1000251-1",
-    "originStopId" : "6690",
-    "routeId" : "1000251",
-    "scheduledDurationMinutes" : 103,
-    "sectionFareTiers" : [
-      {
-        "boardingStopSequence" : 12,
-        "fareCents" : 1310
-      },
-      {
-        "boardingStopSequence" : 13,
-        "fareCents" : 1060
-      },
-      {
-        "boardingStopSequence" : 16,
-        "fareCents" : 560
-      }
-    ],
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 2760,
-    "destinationStopId" : "6690",
-    "direction" : "2",
-    "id" : "1000251-2",
-    "originStopId" : "1546",
-    "routeId" : "1000251",
-    "scheduledDurationMinutes" : 103,
-    "sectionFareTiers" : [
-      {
-        "boardingStopSequence" : 30,
-        "fareCents" : 1950
-      },
-      {
-        "boardingStopSequence" : 31,
-        "fareCents" : 1240
-      },
-      {
-        "boardingStopSequence" : 32,
-        "fareCents" : 660
-      }
-    ],
-    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 2080,
@@ -3098,7 +2972,7 @@
     "id" : "1000262-1",
     "originStopId" : "10000258",
     "routeId" : "1000262",
-    "scheduledDurationMinutes" : 92,
+    "scheduledDurationMinutes" : 129,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 20,
@@ -3122,7 +2996,7 @@
     "id" : "1000262-2",
     "originStopId" : "13327",
     "routeId" : "1000262",
-    "scheduledDurationMinutes" : 92,
+    "scheduledDurationMinutes" : 129,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -3267,7 +3141,7 @@
     "id" : "1000270-1",
     "originStopId" : "13079",
     "routeId" : "1000270",
-    "scheduledDurationMinutes" : 17,
+    "scheduledDurationMinutes" : 14,
     "serviceType" : "T"
   },
   {
@@ -3519,7 +3393,7 @@
     "id" : "1000284-1",
     "originStopId" : "10000011",
     "routeId" : "1000284",
-    "scheduledDurationMinutes" : 68,
+    "scheduledDurationMinutes" : 69,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -3535,7 +3409,7 @@
     "id" : "1000284-2",
     "originStopId" : "10000105",
     "routeId" : "1000284",
-    "scheduledDurationMinutes" : 68,
+    "scheduledDurationMinutes" : 69,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -3555,7 +3429,7 @@
     "id" : "1000285-1",
     "originStopId" : "13079",
     "routeId" : "1000285",
-    "scheduledDurationMinutes" : 56,
+    "scheduledDurationMinutes" : 52,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -3566,16 +3440,6 @@
         "fareCents" : 580
       }
     ],
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 920,
-    "destinationStopId" : "13079",
-    "direction" : "2",
-    "id" : "1000285-2",
-    "originStopId" : "13063",
-    "routeId" : "1000285",
-    "scheduledDurationMinutes" : 56,
     "serviceType" : "T"
   },
   {
@@ -3846,7 +3710,7 @@
     "id" : "1000296-1",
     "originStopId" : "179",
     "routeId" : "1000296",
-    "scheduledDurationMinutes" : 65,
+    "scheduledDurationMinutes" : 56,
     "serviceType" : "R"
   },
   {
@@ -3856,7 +3720,7 @@
     "id" : "1000296-2",
     "originStopId" : "395",
     "routeId" : "1000296",
-    "scheduledDurationMinutes" : 65,
+    "scheduledDurationMinutes" : 56,
     "serviceType" : "R"
   },
   {
@@ -3918,7 +3782,7 @@
     "id" : "1000304-1",
     "originStopId" : "10000142",
     "routeId" : "1000304",
-    "scheduledDurationMinutes" : 36,
+    "scheduledDurationMinutes" : 35,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -3942,7 +3806,7 @@
     "id" : "1000304-2",
     "originStopId" : "179",
     "routeId" : "1000304",
-    "scheduledDurationMinutes" : 36,
+    "scheduledDurationMinutes" : 35,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -3956,13 +3820,13 @@
     "serviceType" : "R"
   },
   {
-    "adultFullFareCents" : 740,
+    "adultFullFareCents" : 770,
     "destinationStopId" : "10000142",
     "direction" : "1",
     "id" : "1000305-1",
     "originStopId" : "64",
     "routeId" : "1000305",
-    "scheduledDurationMinutes" : 22,
+    "scheduledDurationMinutes" : 21,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -3988,7 +3852,7 @@
     "id" : "1000307-1",
     "originStopId" : "491",
     "routeId" : "1000307",
-    "scheduledDurationMinutes" : 33,
+    "scheduledDurationMinutes" : 32,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -4022,7 +3886,7 @@
     "id" : "1000309-1",
     "originStopId" : "12400",
     "routeId" : "1000309",
-    "scheduledDurationMinutes" : 44,
+    "scheduledDurationMinutes" : 43,
     "serviceType" : "T"
   },
   {
@@ -4032,7 +3896,7 @@
     "id" : "1000309-2",
     "originStopId" : "12351",
     "routeId" : "1000309",
-    "scheduledDurationMinutes" : 44,
+    "scheduledDurationMinutes" : 43,
     "serviceType" : "T"
   },
   {
@@ -4042,7 +3906,7 @@
     "id" : "1000310-1",
     "originStopId" : "12400",
     "routeId" : "1000310",
-    "scheduledDurationMinutes" : 45,
+    "scheduledDurationMinutes" : 44,
     "serviceType" : "T"
   },
   {
@@ -4052,7 +3916,7 @@
     "id" : "1000310-2",
     "originStopId" : "12351",
     "routeId" : "1000310",
-    "scheduledDurationMinutes" : 45,
+    "scheduledDurationMinutes" : 44,
     "serviceType" : "T"
   },
   {
@@ -4062,7 +3926,7 @@
     "id" : "1000311-1",
     "originStopId" : "847",
     "routeId" : "1000311",
-    "scheduledDurationMinutes" : 44,
+    "scheduledDurationMinutes" : 40,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -4078,7 +3942,7 @@
     "id" : "1000311-2",
     "originStopId" : "12351",
     "routeId" : "1000311",
-    "scheduledDurationMinutes" : 44,
+    "scheduledDurationMinutes" : 40,
     "serviceType" : "T"
   },
   {
@@ -4088,7 +3952,7 @@
     "id" : "1000312-1",
     "originStopId" : "10000133",
     "routeId" : "1000312",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 49,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -4108,7 +3972,7 @@
     "id" : "1000312-2",
     "originStopId" : "12746",
     "routeId" : "1000312",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 49,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -4168,7 +4032,7 @@
     "id" : "1000314-1",
     "originStopId" : "1046",
     "routeId" : "1000314",
-    "scheduledDurationMinutes" : 92,
+    "scheduledDurationMinutes" : 110,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -4192,7 +4056,7 @@
     "id" : "1000314-2",
     "originStopId" : "6326",
     "routeId" : "1000314",
-    "scheduledDurationMinutes" : 92,
+    "scheduledDurationMinutes" : 110,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -4484,7 +4348,7 @@
     "id" : "1000333-1",
     "originStopId" : "12362",
     "routeId" : "1000333",
-    "scheduledDurationMinutes" : 63,
+    "scheduledDurationMinutes" : 61,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -4690,7 +4554,7 @@
     "id" : "1000345-1",
     "originStopId" : "633",
     "routeId" : "1000345",
-    "scheduledDurationMinutes" : 55,
+    "scheduledDurationMinutes" : 50,
     "serviceType" : "T"
   },
   {
@@ -4700,7 +4564,7 @@
     "id" : "1000346-1",
     "originStopId" : "633",
     "routeId" : "1000346",
-    "scheduledDurationMinutes" : 56,
+    "scheduledDurationMinutes" : 52,
     "serviceType" : "T"
   },
   {
@@ -5116,7 +4980,7 @@
     "id" : "1000372-1",
     "originStopId" : "9843",
     "routeId" : "1000372",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 76,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -5136,7 +5000,7 @@
     "id" : "1000372-2",
     "originStopId" : "10000110",
     "routeId" : "1000372",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 76,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -5272,7 +5136,7 @@
     "id" : "1000383-1",
     "originStopId" : "9593",
     "routeId" : "1000383",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 66,
     "serviceType" : "R"
   },
   {
@@ -5282,7 +5146,7 @@
     "id" : "1000383-2",
     "originStopId" : "929",
     "routeId" : "1000383",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -5298,7 +5162,7 @@
     "id" : "1000384-1",
     "originStopId" : "9593",
     "routeId" : "1000384",
-    "scheduledDurationMinutes" : 73,
+    "scheduledDurationMinutes" : 72,
     "serviceType" : "T"
   },
   {
@@ -5308,7 +5172,7 @@
     "id" : "1000384-2",
     "originStopId" : "929",
     "routeId" : "1000384",
-    "scheduledDurationMinutes" : 73,
+    "scheduledDurationMinutes" : 72,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -5348,7 +5212,7 @@
     "id" : "1000386-1",
     "originStopId" : "8150",
     "routeId" : "1000386",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -5364,7 +5228,7 @@
     "id" : "1000386-2",
     "originStopId" : "739",
     "routeId" : "1000386",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -5648,7 +5512,7 @@
     "id" : "1000405-1",
     "originStopId" : "13341",
     "routeId" : "1000405",
-    "scheduledDurationMinutes" : 68,
+    "scheduledDurationMinutes" : 65,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 28,
@@ -5664,7 +5528,7 @@
     "id" : "1000405-2",
     "originStopId" : "13126",
     "routeId" : "1000405",
-    "scheduledDurationMinutes" : 68,
+    "scheduledDurationMinutes" : 65,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 28,
@@ -5680,7 +5544,7 @@
     "id" : "1000406-1",
     "originStopId" : "13341",
     "routeId" : "1000406",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 72,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 28,
@@ -5696,7 +5560,7 @@
     "id" : "1000406-2",
     "originStopId" : "13126",
     "routeId" : "1000406",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 72,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 29,
@@ -5824,7 +5688,7 @@
     "id" : "1000418-1",
     "originStopId" : "10000114",
     "routeId" : "1000418",
-    "scheduledDurationMinutes" : 23,
+    "scheduledDurationMinutes" : 24,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 27,
@@ -6185,7 +6049,7 @@
     "id" : "1000454-1",
     "originStopId" : "10000011",
     "routeId" : "1000454",
-    "scheduledDurationMinutes" : 82,
+    "scheduledDurationMinutes" : 99,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -6205,7 +6069,7 @@
     "id" : "1000454-2",
     "originStopId" : "4246",
     "routeId" : "1000454",
-    "scheduledDurationMinutes" : 82,
+    "scheduledDurationMinutes" : 99,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 26,
@@ -6214,6 +6078,10 @@
       {
         "boardingStopSequence" : 27,
         "fareCents" : 910
+      },
+      {
+        "boardingStopSequence" : 33,
+        "fareCents" : 810
       }
     ],
     "serviceType" : "NT"
@@ -6551,6 +6419,16 @@
     "serviceType" : "T"
   },
   {
+    "adultFullFareCents" : 580,
+    "destinationStopId" : "10000297",
+    "direction" : "1",
+    "id" : "1000469-1",
+    "originStopId" : "10281",
+    "routeId" : "1000469",
+    "scheduledDurationMinutes" : 10,
+    "serviceType" : "T"
+  },
+  {
     "destinationStopId" : "12400",
     "direction" : "1",
     "id" : "1000471-1",
@@ -6661,7 +6539,7 @@
     "id" : "1000490-1",
     "originStopId" : "13010",
     "routeId" : "1000490",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 74,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -6837,7 +6715,7 @@
     "id" : "1000505-1",
     "originStopId" : "9965",
     "routeId" : "1000505",
-    "scheduledDurationMinutes" : 43,
+    "scheduledDurationMinutes" : 44,
     "serviceType" : "T"
   },
   {
@@ -6847,7 +6725,7 @@
     "id" : "1000505-2",
     "originStopId" : "10000179",
     "routeId" : "1000505",
-    "scheduledDurationMinutes" : 43,
+    "scheduledDurationMinutes" : 44,
     "serviceType" : "T"
   },
   {
@@ -7049,8 +6927,8 @@
     "id" : "1000523-1",
     "originStopId" : "13345",
     "routeId" : "1000523",
-    "scheduledDurationMinutes" : 50,
-    "serviceType" : "N"
+    "scheduledDurationMinutes" : 64,
+    "serviceType" : "NT"
   },
   {
     "destinationStopId" : "12792",
@@ -7145,17 +7023,7 @@
     "id" : "1000530-1",
     "originStopId" : "10000183",
     "routeId" : "1000530",
-    "scheduledDurationMinutes" : 33,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 780,
-    "destinationStopId" : "10000183",
-    "direction" : "2",
-    "id" : "1000530-2",
-    "originStopId" : "1146",
-    "routeId" : "1000530",
-    "scheduledDurationMinutes" : 33,
+    "scheduledDurationMinutes" : 42,
     "serviceType" : "T"
   },
   {
@@ -7181,7 +7049,7 @@
     "id" : "1000533-1",
     "originStopId" : "6181",
     "routeId" : "1000533",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 77,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -7205,7 +7073,7 @@
     "id" : "1000533-2",
     "originStopId" : "9019",
     "routeId" : "1000533",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 77,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -7414,7 +7282,7 @@
     "id" : "1000543-1",
     "originStopId" : "1704",
     "routeId" : "1000543",
-    "scheduledDurationMinutes" : 73,
+    "scheduledDurationMinutes" : 90,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 2,
@@ -7701,7 +7569,7 @@
     "id" : "1000562-1",
     "originStopId" : "6256",
     "routeId" : "1000562",
-    "scheduledDurationMinutes" : 102,
+    "scheduledDurationMinutes" : 103,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -7721,7 +7589,7 @@
     "id" : "1000562-2",
     "originStopId" : "918",
     "routeId" : "1000562",
-    "scheduledDurationMinutes" : 102,
+    "scheduledDurationMinutes" : 103,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 25,
@@ -8001,7 +7869,7 @@
     "id" : "1000590-1",
     "originStopId" : "9216",
     "routeId" : "1000590",
-    "scheduledDurationMinutes" : 65,
+    "scheduledDurationMinutes" : 64,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -8078,16 +7946,6 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 900,
-    "destinationStopId" : "752",
-    "direction" : "1",
-    "id" : "1000597-1",
-    "originStopId" : "12895",
-    "routeId" : "1000597",
-    "scheduledDurationMinutes" : 51,
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 1490,
     "destinationStopId" : "6560",
     "direction" : "1",
@@ -8150,7 +8008,7 @@
     "id" : "1000602-1",
     "originStopId" : "10000321",
     "routeId" : "1000602",
-    "scheduledDurationMinutes" : 66,
+    "scheduledDurationMinutes" : 67,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -8174,7 +8032,7 @@
     "id" : "1000602-2",
     "originStopId" : "379",
     "routeId" : "1000602",
-    "scheduledDurationMinutes" : 66,
+    "scheduledDurationMinutes" : 67,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -8202,7 +8060,7 @@
     "id" : "1000603-1",
     "originStopId" : "10000327",
     "routeId" : "1000603",
-    "scheduledDurationMinutes" : 28,
+    "scheduledDurationMinutes" : 29,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -8218,7 +8076,7 @@
     "id" : "1000603-2",
     "originStopId" : "985",
     "routeId" : "1000603",
-    "scheduledDurationMinutes" : 28,
+    "scheduledDurationMinutes" : 29,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -8362,22 +8220,13 @@
     "serviceType" : "T"
   },
   {
-    "destinationStopId" : "1326",
-    "direction" : "1",
-    "id" : "1000618-1",
-    "originStopId" : "12743",
-    "routeId" : "1000618",
-    "scheduledDurationMinutes" : 67,
-    "serviceType" : "N"
-  },
-  {
     "adultFullFareCents" : 6070,
     "destinationStopId" : "188",
     "direction" : "1",
     "id" : "1000619-1",
     "originStopId" : "13345",
     "routeId" : "1000619",
-    "scheduledDurationMinutes" : 124,
+    "scheduledDurationMinutes" : 118,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -8516,7 +8365,7 @@
     "id" : "1000632-1",
     "originStopId" : "10000321",
     "routeId" : "1000632",
-    "scheduledDurationMinutes" : 63,
+    "scheduledDurationMinutes" : 60,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -8540,7 +8389,7 @@
     "id" : "1000632-2",
     "originStopId" : "203",
     "routeId" : "1000632",
-    "scheduledDurationMinutes" : 63,
+    "scheduledDurationMinutes" : 60,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -8842,7 +8691,7 @@
     "id" : "1000648-1",
     "originStopId" : "10000011",
     "routeId" : "1000648",
-    "scheduledDurationMinutes" : 71,
+    "scheduledDurationMinutes" : 83,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -8862,7 +8711,7 @@
     "id" : "1000648-2",
     "originStopId" : "13387",
     "routeId" : "1000648",
-    "scheduledDurationMinutes" : 71,
+    "scheduledDurationMinutes" : 83,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -8966,7 +8815,7 @@
     "id" : "1000654-1",
     "originStopId" : "10000327",
     "routeId" : "1000654",
-    "scheduledDurationMinutes" : 71,
+    "scheduledDurationMinutes" : 72,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -8990,7 +8839,7 @@
     "id" : "1000654-2",
     "originStopId" : "9629",
     "routeId" : "1000654",
-    "scheduledDurationMinutes" : 71,
+    "scheduledDurationMinutes" : 72,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 7,
@@ -9014,7 +8863,7 @@
     "id" : "1000655-1",
     "originStopId" : "10000327",
     "routeId" : "1000655",
-    "scheduledDurationMinutes" : 99,
+    "scheduledDurationMinutes" : 100,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -9034,7 +8883,7 @@
     "id" : "1000655-2",
     "originStopId" : "12746",
     "routeId" : "1000655",
-    "scheduledDurationMinutes" : 99,
+    "scheduledDurationMinutes" : 100,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -9054,7 +8903,7 @@
     "id" : "1000656-1",
     "originStopId" : "10000327",
     "routeId" : "1000656",
-    "scheduledDurationMinutes" : 70,
+    "scheduledDurationMinutes" : 68,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -9074,7 +8923,7 @@
     "id" : "1000656-2",
     "originStopId" : "10000363",
     "routeId" : "1000656",
-    "scheduledDurationMinutes" : 70,
+    "scheduledDurationMinutes" : 68,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -9189,9 +9038,9 @@
     "destinationStopId" : "8207",
     "direction" : "1",
     "id" : "1000664-1",
-    "originStopId" : "1244",
+    "originStopId" : "10000413",
     "routeId" : "1000664",
-    "scheduledDurationMinutes" : 80,
+    "scheduledDurationMinutes" : 75,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 23,
@@ -9247,7 +9096,7 @@
     "id" : "1000667-1",
     "originStopId" : "9901",
     "routeId" : "1000667",
-    "scheduledDurationMinutes" : 80,
+    "scheduledDurationMinutes" : 77,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -9347,7 +9196,7 @@
     "id" : "1000676-1",
     "originStopId" : "10000377",
     "routeId" : "1000676",
-    "scheduledDurationMinutes" : 31,
+    "scheduledDurationMinutes" : 30,
     "serviceType" : "R"
   },
   {
@@ -9357,7 +9206,7 @@
     "id" : "1000677-1",
     "originStopId" : "10000377",
     "routeId" : "1000677",
-    "scheduledDurationMinutes" : 32,
+    "scheduledDurationMinutes" : 31,
     "serviceType" : "T"
   },
   {
@@ -9457,7 +9306,7 @@
     "id" : "1000682-1",
     "originStopId" : "926",
     "routeId" : "1000682",
-    "scheduledDurationMinutes" : 25,
+    "scheduledDurationMinutes" : 29,
     "serviceType" : "NT"
   },
   {
@@ -9597,23 +9446,13 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 5840,
-    "destinationStopId" : "4246",
-    "direction" : "1",
-    "id" : "1000689-1",
-    "originStopId" : "4246",
-    "routeId" : "1000689",
-    "scheduledDurationMinutes" : 110,
-    "serviceType" : "R"
-  },
-  {
     "adultFullFareCents" : 2380,
     "destinationStopId" : "179",
     "direction" : "1",
     "id" : "1000690-1",
     "originStopId" : "10000405",
     "routeId" : "1000690",
-    "scheduledDurationMinutes" : 128,
+    "scheduledDurationMinutes" : 129,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -9685,26 +9524,6 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 800,
-    "destinationStopId" : "13251",
-    "direction" : "1",
-    "id" : "1000695-1",
-    "originStopId" : "10370",
-    "routeId" : "1000695",
-    "scheduledDurationMinutes" : 20,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 800,
-    "destinationStopId" : "10370",
-    "direction" : "2",
-    "id" : "1000695-2",
-    "originStopId" : "13251",
-    "routeId" : "1000695",
-    "scheduledDurationMinutes" : 20,
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 1980,
     "destinationStopId" : "13010",
     "direction" : "1",
@@ -9737,13 +9556,558 @@
     "serviceType" : "T"
   },
   {
+    "adultFullFareCents" : 1450,
+    "destinationStopId" : "10000408",
+    "direction" : "1",
+    "id" : "1000700-1",
+    "originStopId" : "559",
+    "routeId" : "1000700",
+    "scheduledDurationMinutes" : 90,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 1450,
+    "destinationStopId" : "559",
+    "direction" : "2",
+    "id" : "1000700-2",
+    "originStopId" : "10000408",
+    "routeId" : "1000700",
+    "scheduledDurationMinutes" : 90,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 1170,
+    "destinationStopId" : "12746",
+    "direction" : "1",
+    "id" : "1000701-1",
+    "originStopId" : "10000133",
+    "routeId" : "1000701",
+    "scheduledDurationMinutes" : 60,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1080,
+    "destinationStopId" : "9501",
+    "direction" : "1",
+    "id" : "1000702-1",
+    "originStopId" : "9849",
+    "routeId" : "1000702",
+    "scheduledDurationMinutes" : 73,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 2900,
+    "destinationStopId" : "12409",
+    "direction" : "1",
+    "id" : "1000703-1",
+    "originStopId" : "929",
+    "routeId" : "1000703",
+    "scheduledDurationMinutes" : 135,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 580,
+    "destinationStopId" : "6635",
+    "direction" : "1",
+    "id" : "1000704-1",
+    "originStopId" : "10000412",
+    "routeId" : "1000704",
+    "scheduledDurationMinutes" : 32,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 580,
+    "destinationStopId" : "10000412",
+    "direction" : "2",
+    "id" : "1000704-2",
+    "originStopId" : "6635",
+    "routeId" : "1000704",
+    "scheduledDurationMinutes" : 32,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 670,
+    "destinationStopId" : "4255",
+    "direction" : "1",
+    "id" : "1000705-1",
+    "originStopId" : "1124",
+    "routeId" : "1000705",
+    "scheduledDurationMinutes" : 47,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 580,
+    "destinationStopId" : "4246",
+    "direction" : "1",
+    "id" : "1000706-1",
+    "originStopId" : "1406",
+    "routeId" : "1000706",
+    "scheduledDurationMinutes" : 61,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 580,
+    "destinationStopId" : "1406",
+    "direction" : "2",
+    "id" : "1000706-2",
+    "originStopId" : "4246",
+    "routeId" : "1000706",
+    "scheduledDurationMinutes" : 61,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 580,
+    "destinationStopId" : "1406",
+    "direction" : "1",
+    "id" : "1000707-1",
+    "originStopId" : "4246",
+    "routeId" : "1000707",
+    "scheduledDurationMinutes" : 52,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1140,
+    "destinationStopId" : "1441",
+    "direction" : "1",
+    "id" : "1000708-1",
+    "originStopId" : "82",
+    "routeId" : "1000708",
+    "scheduledDurationMinutes" : 64,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 1140,
+    "destinationStopId" : "82",
+    "direction" : "2",
+    "id" : "1000708-2",
+    "originStopId" : "1441",
+    "routeId" : "1000708",
+    "scheduledDurationMinutes" : 64,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 1140,
+    "destinationStopId" : "1441",
+    "direction" : "1",
+    "id" : "1000709-1",
+    "originStopId" : "3225",
+    "routeId" : "1000709",
+    "scheduledDurationMinutes" : 90,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 830,
+    "destinationStopId" : "4246",
+    "direction" : "1",
+    "id" : "1000710-1",
+    "originStopId" : "10000321",
+    "routeId" : "1000710",
+    "scheduledDurationMinutes" : 39,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 830,
+    "destinationStopId" : "10000321",
+    "direction" : "2",
+    "id" : "1000710-2",
+    "originStopId" : "4246",
+    "routeId" : "1000710",
+    "scheduledDurationMinutes" : 39,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 790,
+    "destinationStopId" : "6333",
+    "direction" : "1",
+    "id" : "1000711-1",
+    "originStopId" : "6261",
+    "routeId" : "1000711",
+    "scheduledDurationMinutes" : 22,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 790,
+    "destinationStopId" : "6261",
+    "direction" : "2",
+    "id" : "1000711-2",
+    "originStopId" : "6333",
+    "routeId" : "1000711",
+    "scheduledDurationMinutes" : 22,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 790,
+    "destinationStopId" : "6333",
+    "direction" : "1",
+    "id" : "1000712-1",
+    "originStopId" : "6261",
+    "routeId" : "1000712",
+    "scheduledDurationMinutes" : 25,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 2080,
+    "destinationStopId" : "12399",
+    "direction" : "1",
+    "id" : "1000713-1",
+    "originStopId" : "8216",
+    "routeId" : "1000713",
+    "scheduledDurationMinutes" : 71,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 560,
+    "destinationStopId" : "6586",
+    "direction" : "1",
+    "id" : "1000714-1",
+    "originStopId" : "12880",
+    "routeId" : "1000714",
+    "scheduledDurationMinutes" : 48,
+    "serviceType" : "NT"
+  },
+  {
+    "adultFullFareCents" : 2700,
+    "destinationStopId" : "9965",
+    "direction" : "1",
+    "id" : "1000715-1",
+    "originStopId" : "119",
+    "routeId" : "1000715",
+    "scheduledDurationMinutes" : 53,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1260,
+    "destinationStopId" : "379",
+    "direction" : "1",
+    "id" : "1000716-1",
+    "originStopId" : "10000321",
+    "routeId" : "1000716",
+    "scheduledDurationMinutes" : 62,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1260,
+    "destinationStopId" : "10000321",
+    "direction" : "2",
+    "id" : "1000716-2",
+    "originStopId" : "379",
+    "routeId" : "1000716",
+    "scheduledDurationMinutes" : 62,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1030,
+    "destinationStopId" : "13126",
+    "direction" : "1",
+    "id" : "1000718-1",
+    "originStopId" : "13126",
+    "routeId" : "1000718",
+    "scheduledDurationMinutes" : 50,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 730,
+    "destinationStopId" : "10000276",
+    "direction" : "1",
+    "id" : "1000719-1",
+    "originStopId" : "10000276",
+    "routeId" : "1000719",
+    "scheduledDurationMinutes" : 23,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 730,
+    "destinationStopId" : "10000276",
+    "direction" : "1",
+    "id" : "1000720-1",
+    "originStopId" : "10000276",
+    "routeId" : "1000720",
+    "scheduledDurationMinutes" : 20,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 600,
+    "destinationStopId" : "10000417",
+    "direction" : "1",
+    "id" : "1000721-1",
+    "originStopId" : "10000417",
+    "routeId" : "1000721",
+    "scheduledDurationMinutes" : 10,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 670,
+    "destinationStopId" : "10000416",
+    "direction" : "1",
+    "id" : "1000722-1",
+    "originStopId" : "4001",
+    "routeId" : "1000722",
+    "scheduledDurationMinutes" : 31,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 670,
+    "destinationStopId" : "10000416",
+    "direction" : "1",
+    "id" : "1000723-1",
+    "originStopId" : "4255",
+    "routeId" : "1000723",
+    "scheduledDurationMinutes" : 40,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 490,
+    "destinationStopId" : "6626",
+    "direction" : "1",
+    "id" : "1000724-1",
+    "originStopId" : "6626",
+    "routeId" : "1000724",
+    "scheduledDurationMinutes" : 22,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1550,
+    "destinationStopId" : "10000422",
+    "direction" : "1",
+    "id" : "1000725-1",
+    "originStopId" : "10000421",
+    "routeId" : "1000725",
+    "scheduledDurationMinutes" : 47,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1550,
+    "destinationStopId" : "10000421",
+    "direction" : "2",
+    "id" : "1000725-2",
+    "originStopId" : "10000422",
+    "routeId" : "1000725",
+    "scheduledDurationMinutes" : 47,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1050,
+    "destinationStopId" : "10000421",
+    "direction" : "1",
+    "id" : "1000726-1",
+    "originStopId" : "9891",
+    "routeId" : "1000726",
+    "scheduledDurationMinutes" : 72,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 1050,
+    "destinationStopId" : "9891",
+    "direction" : "2",
+    "id" : "1000726-2",
+    "originStopId" : "10000421",
+    "routeId" : "1000726",
+    "scheduledDurationMinutes" : 72,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 1050,
+    "destinationStopId" : "10000421",
+    "direction" : "1",
+    "id" : "1000727-1",
+    "originStopId" : "9967",
+    "routeId" : "1000727",
+    "scheduledDurationMinutes" : 46,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 1210,
+    "destinationStopId" : "13393",
+    "direction" : "1",
+    "id" : "1000728-1",
+    "originStopId" : "10000421",
+    "routeId" : "1000728",
+    "scheduledDurationMinutes" : 51,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 1210,
+    "destinationStopId" : "10000421",
+    "direction" : "2",
+    "id" : "1000728-2",
+    "originStopId" : "13393",
+    "routeId" : "1000728",
+    "scheduledDurationMinutes" : 51,
+    "serviceType" : "R"
+  },
+  {
+    "destinationStopId" : "10000421",
+    "direction" : "1",
+    "id" : "1000729-1",
+    "originStopId" : "12409",
+    "routeId" : "1000729",
+    "scheduledDurationMinutes" : 68,
+    "serviceType" : "R"
+  },
+  {
+    "destinationStopId" : "12409",
+    "direction" : "2",
+    "id" : "1000729-2",
+    "originStopId" : "10000421",
+    "routeId" : "1000729",
+    "scheduledDurationMinutes" : 68,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 2760,
+    "destinationStopId" : "1546",
+    "direction" : "1",
+    "id" : "1000730-1",
+    "originStopId" : "10000421",
+    "routeId" : "1000730",
+    "scheduledDurationMinutes" : 115,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 2760,
+    "destinationStopId" : "10000421",
+    "direction" : "2",
+    "id" : "1000730-2",
+    "originStopId" : "1546",
+    "routeId" : "1000730",
+    "scheduledDurationMinutes" : 115,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 2080,
+    "destinationStopId" : "10000368",
+    "direction" : "1",
+    "id" : "1000731-1",
+    "originStopId" : "10000421",
+    "routeId" : "1000731",
+    "scheduledDurationMinutes" : 44,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 2080,
+    "destinationStopId" : "10000421",
+    "direction" : "2",
+    "id" : "1000731-2",
+    "originStopId" : "10000368",
+    "routeId" : "1000731",
+    "scheduledDurationMinutes" : 44,
+    "serviceType" : "R"
+  },
+  {
+    "adultFullFareCents" : 2260,
+    "destinationStopId" : "10000421",
+    "direction" : "1",
+    "id" : "1000732-1",
+    "originStopId" : "985",
+    "routeId" : "1000732",
+    "scheduledDurationMinutes" : 77,
+    "serviceType" : "N"
+  },
+  {
+    "adultFullFareCents" : 2260,
+    "destinationStopId" : "985",
+    "direction" : "2",
+    "id" : "1000732-2",
+    "originStopId" : "10000421",
+    "routeId" : "1000732",
+    "scheduledDurationMinutes" : 77,
+    "serviceType" : "N"
+  },
+  {
+    "adultFullFareCents" : 1690,
+    "destinationStopId" : "6609",
+    "direction" : "1",
+    "id" : "1000733-1",
+    "originStopId" : "10000292",
+    "routeId" : "1000733",
+    "scheduledDurationMinutes" : 72,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 960,
+    "destinationStopId" : "6626",
+    "direction" : "1",
+    "id" : "1000734-1",
+    "originStopId" : "6333",
+    "routeId" : "1000734",
+    "scheduledDurationMinutes" : 50,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1050,
+    "destinationStopId" : "9960",
+    "direction" : "1",
+    "id" : "1000735-1",
+    "originStopId" : "10000421",
+    "routeId" : "1000735",
+    "scheduledDurationMinutes" : 27,
+    "serviceType" : "R"
+  },
+  {
+    "destinationStopId" : "12743",
+    "direction" : "1",
+    "id" : "1000736-1",
+    "originStopId" : "12894",
+    "routeId" : "1000736",
+    "scheduledDurationMinutes" : 67,
+    "serviceType" : "T"
+  },
+  {
+    "destinationStopId" : "12743",
+    "direction" : "1",
+    "id" : "1000737-1",
+    "originStopId" : "12726",
+    "routeId" : "1000737",
+    "scheduledDurationMinutes" : 55,
+    "serviceType" : "T"
+  },
+  {
+    "destinationStopId" : "12726",
+    "direction" : "2",
+    "id" : "1000737-2",
+    "originStopId" : "12743",
+    "routeId" : "1000737",
+    "scheduledDurationMinutes" : 55,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 1450,
+    "destinationStopId" : "10000408",
+    "direction" : "1",
+    "id" : "1000738-1",
+    "originStopId" : "559",
+    "routeId" : "1000738",
+    "scheduledDurationMinutes" : 105,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 2010,
+    "destinationStopId" : "10000183",
+    "direction" : "1",
+    "id" : "1000739-1",
+    "originStopId" : "4025",
+    "routeId" : "1000739",
+    "scheduledDurationMinutes" : 57,
+    "serviceType" : "T"
+  },
+  {
+    "adultFullFareCents" : 510,
+    "destinationStopId" : "9773",
+    "direction" : "1",
+    "id" : "1000742-1",
+    "originStopId" : "9839",
+    "routeId" : "1000742",
+    "scheduledDurationMinutes" : 29,
+    "serviceType" : "T"
+  },
+  {
     "adultFullFareCents" : 670,
     "destinationStopId" : "4025",
     "direction" : "1",
     "id" : "1001-1",
     "originStopId" : "4001",
     "routeId" : "1001",
-    "scheduledDurationMinutes" : 44,
+    "scheduledDurationMinutes" : 46,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -9759,7 +10123,7 @@
     "id" : "1001-2",
     "originStopId" : "4025",
     "routeId" : "1001",
-    "scheduledDurationMinutes" : 44,
+    "scheduledDurationMinutes" : 46,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -9997,18 +10361,8 @@
     "id" : "1016-1",
     "originStopId" : "1146",
     "routeId" : "1016",
-    "scheduledDurationMinutes" : 47,
-    "serviceType" : "R"
-  },
-  {
-    "adultFullFareCents" : 580,
-    "destinationStopId" : "1146",
-    "direction" : "2",
-    "id" : "1016-2",
-    "originStopId" : "4246",
-    "routeId" : "1016",
-    "scheduledDurationMinutes" : 47,
-    "serviceType" : "R"
+    "scheduledDurationMinutes" : 44,
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 1220,
@@ -10217,7 +10571,7 @@
     "id" : "1028-1",
     "originStopId" : "4001",
     "routeId" : "1028",
-    "scheduledDurationMinutes" : 47,
+    "scheduledDurationMinutes" : 46,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -10233,7 +10587,7 @@
     "id" : "1028-2",
     "originStopId" : "12916",
     "routeId" : "1028",
-    "scheduledDurationMinutes" : 47,
+    "scheduledDurationMinutes" : 46,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 25,
@@ -10385,7 +10739,7 @@
     "id" : "1035-1",
     "originStopId" : "8219",
     "routeId" : "1035",
-    "scheduledDurationMinutes" : 22,
+    "scheduledDurationMinutes" : 20,
     "serviceType" : "R"
   },
   {
@@ -10405,7 +10759,7 @@
     "id" : "1037-1",
     "originStopId" : "8250",
     "routeId" : "1037",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 58,
     "serviceType" : "R"
   },
   {
@@ -10415,7 +10769,7 @@
     "id" : "1037-2",
     "originStopId" : "1284",
     "routeId" : "1037",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -10549,7 +10903,7 @@
     "id" : "1042-1",
     "originStopId" : "95",
     "routeId" : "1042",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 73,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 20,
@@ -10565,7 +10919,7 @@
     "id" : "1042-2",
     "originStopId" : "1408",
     "routeId" : "1042",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 73,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -10651,7 +11005,7 @@
     "id" : "1047-1",
     "originStopId" : "853",
     "routeId" : "1047",
-    "scheduledDurationMinutes" : 57,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -10675,7 +11029,7 @@
     "id" : "1047-2",
     "originStopId" : "668",
     "routeId" : "1047",
-    "scheduledDurationMinutes" : 57,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -10761,7 +11115,7 @@
     "id" : "1053-1",
     "originStopId" : "4056",
     "routeId" : "1053",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -10785,7 +11139,7 @@
     "id" : "1053-2",
     "originStopId" : "4025",
     "routeId" : "1053",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -11303,7 +11657,7 @@
     "id" : "1084-1",
     "originStopId" : "9416",
     "routeId" : "1084",
-    "scheduledDurationMinutes" : 32,
+    "scheduledDurationMinutes" : 30,
     "serviceType" : "T"
   },
   {
@@ -11313,7 +11667,7 @@
     "id" : "1085-1",
     "originStopId" : "9434",
     "routeId" : "1085",
-    "scheduledDurationMinutes" : 8,
+    "scheduledDurationMinutes" : 9,
     "serviceType" : "R"
   },
   {
@@ -11363,9 +11717,9 @@
     "destinationStopId" : "12386",
     "direction" : "1",
     "id" : "1089-1",
-    "originStopId" : "1244",
+    "originStopId" : "10000413",
     "routeId" : "1089",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -11381,7 +11735,7 @@
     "id" : "1090-1",
     "originStopId" : "13207",
     "routeId" : "1090",
-    "scheduledDurationMinutes" : 94,
+    "scheduledDurationMinutes" : 88,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 20,
@@ -11481,7 +11835,7 @@
     "id" : "1094-1",
     "originStopId" : "1217",
     "routeId" : "1094",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 75,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -11501,7 +11855,7 @@
     "id" : "1094-2",
     "originStopId" : "12368",
     "routeId" : "1094",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 75,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 23,
@@ -11515,23 +11869,13 @@
     "serviceType" : "R"
   },
   {
-    "adultFullFareCents" : 1020,
-    "destinationStopId" : "9629",
-    "direction" : "1",
-    "id" : "1095-1",
-    "originStopId" : "1217",
-    "routeId" : "1095",
-    "scheduledDurationMinutes" : 34,
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 780,
     "destinationStopId" : "1284",
     "direction" : "1",
     "id" : "1096-1",
     "originStopId" : "1124",
     "routeId" : "1096",
-    "scheduledDurationMinutes" : 49,
+    "scheduledDurationMinutes" : 48,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -11547,7 +11891,7 @@
     "id" : "1096-2",
     "originStopId" : "1284",
     "routeId" : "1096",
-    "scheduledDurationMinutes" : 49,
+    "scheduledDurationMinutes" : 48,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -11753,7 +12097,7 @@
     "id" : "1108-1",
     "originStopId" : "9888",
     "routeId" : "1108",
-    "scheduledDurationMinutes" : 85,
+    "scheduledDurationMinutes" : 83,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -11773,7 +12117,7 @@
     "id" : "1108-2",
     "originStopId" : "12980",
     "routeId" : "1108",
-    "scheduledDurationMinutes" : 85,
+    "scheduledDurationMinutes" : 83,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -11793,7 +12137,7 @@
     "id" : "1109-1",
     "originStopId" : "9888",
     "routeId" : "1109",
-    "scheduledDurationMinutes" : 47,
+    "scheduledDurationMinutes" : 51,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 7,
@@ -11813,7 +12157,7 @@
     "id" : "1109-2",
     "originStopId" : "9531",
     "routeId" : "1109",
-    "scheduledDurationMinutes" : 47,
+    "scheduledDurationMinutes" : 51,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -11921,7 +12265,7 @@
     "id" : "1115-1",
     "originStopId" : "1253",
     "routeId" : "1115",
-    "scheduledDurationMinutes" : 70,
+    "scheduledDurationMinutes" : 91,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -11937,7 +12281,7 @@
     "id" : "1115-2",
     "originStopId" : "9019",
     "routeId" : "1115",
-    "scheduledDurationMinutes" : 70,
+    "scheduledDurationMinutes" : 91,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -12141,7 +12485,7 @@
     "id" : "1123-1",
     "originStopId" : "6299",
     "routeId" : "1123",
-    "scheduledDurationMinutes" : 81,
+    "scheduledDurationMinutes" : 86,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -12157,7 +12501,7 @@
     "id" : "1123-2",
     "originStopId" : "13341",
     "routeId" : "1123",
-    "scheduledDurationMinutes" : 81,
+    "scheduledDurationMinutes" : 86,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 20,
@@ -12248,16 +12592,6 @@
     "originStopId" : "6586",
     "routeId" : "1127",
     "scheduledDurationMinutes" : 12,
-    "serviceType" : "R"
-  },
-  {
-    "adultFullFareCents" : 510,
-    "destinationStopId" : "6630",
-    "direction" : "1",
-    "id" : "1128-1",
-    "originStopId" : "6630",
-    "routeId" : "1128",
-    "scheduledDurationMinutes" : 27,
     "serviceType" : "R"
   },
   {
@@ -12407,7 +12741,7 @@
     "id" : "1138-1",
     "originStopId" : "9888",
     "routeId" : "1138",
-    "scheduledDurationMinutes" : 42,
+    "scheduledDurationMinutes" : 41,
     "serviceType" : "R"
   },
   {
@@ -12417,7 +12751,7 @@
     "id" : "1138-2",
     "originStopId" : "6635",
     "routeId" : "1138",
-    "scheduledDurationMinutes" : 42,
+    "scheduledDurationMinutes" : 41,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -12741,7 +13075,7 @@
     "id" : "1157-1",
     "originStopId" : "8157",
     "routeId" : "1157",
-    "scheduledDurationMinutes" : 23,
+    "scheduledDurationMinutes" : 21,
     "serviceType" : "R"
   },
   {
@@ -12901,7 +13235,7 @@
     "id" : "1165-1",
     "originStopId" : "10249",
     "routeId" : "1165",
-    "scheduledDurationMinutes" : 57,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -12917,7 +13251,7 @@
     "id" : "1165-2",
     "originStopId" : "739",
     "routeId" : "1165",
-    "scheduledDurationMinutes" : 57,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 28,
@@ -13075,7 +13409,7 @@
     "id" : "1176-1",
     "originStopId" : "9646",
     "routeId" : "1176",
-    "scheduledDurationMinutes" : 61,
+    "scheduledDurationMinutes" : 62,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -13095,7 +13429,7 @@
     "id" : "1176-2",
     "originStopId" : "1379",
     "routeId" : "1176",
-    "scheduledDurationMinutes" : 61,
+    "scheduledDurationMinutes" : 62,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -13659,8 +13993,8 @@
     "id" : "1202-1",
     "originStopId" : "1406",
     "routeId" : "1202",
-    "scheduledDurationMinutes" : 46,
-    "serviceType" : "R"
+    "scheduledDurationMinutes" : 45,
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 580,
@@ -13669,8 +14003,8 @@
     "id" : "1202-2",
     "originStopId" : "9019",
     "routeId" : "1202",
-    "scheduledDurationMinutes" : 46,
-    "serviceType" : "R"
+    "scheduledDurationMinutes" : 45,
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 670,
@@ -13895,7 +14229,7 @@
     "id" : "1213-1",
     "originStopId" : "9441",
     "routeId" : "1213",
-    "scheduledDurationMinutes" : 65,
+    "scheduledDurationMinutes" : 68,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 22,
@@ -13915,7 +14249,7 @@
     "id" : "1213-2",
     "originStopId" : "1109",
     "routeId" : "1213",
-    "scheduledDurationMinutes" : 65,
+    "scheduledDurationMinutes" : 68,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 21,
@@ -13975,7 +14309,7 @@
     "id" : "1215-1",
     "originStopId" : "9438",
     "routeId" : "1215",
-    "scheduledDurationMinutes" : 73,
+    "scheduledDurationMinutes" : 70,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -13995,7 +14329,7 @@
     "id" : "1215-2",
     "originStopId" : "1326",
     "routeId" : "1215",
-    "scheduledDurationMinutes" : 73,
+    "scheduledDurationMinutes" : 70,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -14067,7 +14401,7 @@
     "id" : "1218-1",
     "originStopId" : "9440",
     "routeId" : "1218",
-    "scheduledDurationMinutes" : 33,
+    "scheduledDurationMinutes" : 34,
     "serviceType" : "R"
   },
   {
@@ -14077,7 +14411,7 @@
     "id" : "1218-2",
     "originStopId" : "9580",
     "routeId" : "1218",
-    "scheduledDurationMinutes" : 33,
+    "scheduledDurationMinutes" : 34,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -14539,7 +14873,7 @@
     "id" : "1238-1",
     "originStopId" : "9659",
     "routeId" : "1238",
-    "scheduledDurationMinutes" : 29,
+    "scheduledDurationMinutes" : 28,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -14655,7 +14989,7 @@
     "id" : "1242-1",
     "originStopId" : "9798",
     "routeId" : "1242",
-    "scheduledDurationMinutes" : 43,
+    "scheduledDurationMinutes" : 45,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -14671,7 +15005,7 @@
     "id" : "1242-2",
     "originStopId" : "9538",
     "routeId" : "1242",
-    "scheduledDurationMinutes" : 43,
+    "scheduledDurationMinutes" : 45,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 7,
@@ -14759,7 +15093,7 @@
     "id" : "1245-1",
     "originStopId" : "9834",
     "routeId" : "1245",
-    "scheduledDurationMinutes" : 61,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -14779,7 +15113,7 @@
     "id" : "1245-2",
     "originStopId" : "9115",
     "routeId" : "1245",
-    "scheduledDurationMinutes" : 61,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -15561,7 +15895,7 @@
     "id" : "1278-1",
     "originStopId" : "1146",
     "routeId" : "1278",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 77,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -15581,7 +15915,7 @@
     "id" : "1278-2",
     "originStopId" : "8029",
     "routeId" : "1278",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 77,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -15599,9 +15933,9 @@
     "destinationStopId" : "9501",
     "direction" : "1",
     "id" : "1279-1",
-    "originStopId" : "9849",
+    "originStopId" : "9839",
     "routeId" : "1279",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 79,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -15612,12 +15946,12 @@
   },
   {
     "adultFullFareCents" : 1080,
-    "destinationStopId" : "9849",
+    "destinationStopId" : "9839",
     "direction" : "2",
     "id" : "1279-2",
     "originStopId" : "9501",
     "routeId" : "1279",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 79,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -15641,7 +15975,7 @@
     "id" : "1280-1",
     "originStopId" : "9849",
     "routeId" : "1280",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 63,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -15661,7 +15995,7 @@
     "id" : "1280-2",
     "originStopId" : "9115",
     "routeId" : "1280",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 63,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -15777,7 +16111,7 @@
     "id" : "1286-1",
     "originStopId" : "9982",
     "routeId" : "1286",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -15801,7 +16135,7 @@
     "id" : "1286-2",
     "originStopId" : "9434",
     "routeId" : "1286",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 3,
@@ -15825,7 +16159,7 @@
     "id" : "1287-1",
     "originStopId" : "9629",
     "routeId" : "1287",
-    "scheduledDurationMinutes" : 32,
+    "scheduledDurationMinutes" : 31,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -15841,7 +16175,7 @@
     "id" : "1287-2",
     "originStopId" : "9965",
     "routeId" : "1287",
-    "scheduledDurationMinutes" : 32,
+    "scheduledDurationMinutes" : 31,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -15857,7 +16191,7 @@
     "id" : "1288-1",
     "originStopId" : "13207",
     "routeId" : "1288",
-    "scheduledDurationMinutes" : 81,
+    "scheduledDurationMinutes" : 78,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -15877,7 +16211,7 @@
     "id" : "1288-2",
     "originStopId" : "12980",
     "routeId" : "1288",
-    "scheduledDurationMinutes" : 81,
+    "scheduledDurationMinutes" : 78,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -16301,7 +16635,7 @@
     "id" : "1310-1",
     "originStopId" : "10000275",
     "routeId" : "1310",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -16317,7 +16651,7 @@
     "id" : "1310-2",
     "originStopId" : "12980",
     "routeId" : "1310",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -16555,7 +16889,7 @@
     "id" : "1318-1",
     "originStopId" : "6475",
     "routeId" : "1318",
-    "scheduledDurationMinutes" : 36,
+    "scheduledDurationMinutes" : 40,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -16571,7 +16905,7 @@
     "id" : "1318-2",
     "originStopId" : "6261",
     "routeId" : "1318",
-    "scheduledDurationMinutes" : 36,
+    "scheduledDurationMinutes" : 40,
     "serviceType" : "R"
   },
   {
@@ -16693,7 +17027,7 @@
     "id" : "1323-1",
     "originStopId" : "10000377",
     "routeId" : "1323",
-    "scheduledDurationMinutes" : 48,
+    "scheduledDurationMinutes" : 50,
     "serviceType" : "R"
   },
   {
@@ -16703,7 +17037,7 @@
     "id" : "1323-2",
     "originStopId" : "13284",
     "routeId" : "1323",
-    "scheduledDurationMinutes" : 48,
+    "scheduledDurationMinutes" : 50,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 23,
@@ -16755,7 +17089,7 @@
     "id" : "1326-1",
     "originStopId" : "4025",
     "routeId" : "1326",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 53,
     "serviceType" : "R"
   },
   {
@@ -16765,7 +17099,7 @@
     "id" : "1326-2",
     "originStopId" : "4246",
     "routeId" : "1326",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 53,
     "serviceType" : "R"
   },
   {
@@ -17041,7 +17375,7 @@
     "id" : "1348-1",
     "originStopId" : "6105",
     "routeId" : "1348",
-    "scheduledDurationMinutes" : 31,
+    "scheduledDurationMinutes" : 28,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -17057,7 +17391,7 @@
     "id" : "1348-2",
     "originStopId" : "8207",
     "routeId" : "1348",
-    "scheduledDurationMinutes" : 31,
+    "scheduledDurationMinutes" : 28,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -17105,7 +17439,7 @@
     "id" : "1350-1",
     "originStopId" : "10000002",
     "routeId" : "1350",
-    "scheduledDurationMinutes" : 53,
+    "scheduledDurationMinutes" : 55,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -17121,7 +17455,7 @@
     "id" : "1350-2",
     "originStopId" : "9035",
     "routeId" : "1350",
-    "scheduledDurationMinutes" : 53,
+    "scheduledDurationMinutes" : 55,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -17193,7 +17527,7 @@
     "id" : "1354-1",
     "originStopId" : "6154",
     "routeId" : "1354",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 36,
     "serviceType" : "R"
   },
   {
@@ -17203,7 +17537,7 @@
     "id" : "1354-2",
     "originStopId" : "853",
     "routeId" : "1354",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 36,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -17307,7 +17641,7 @@
     "id" : "1358-1",
     "originStopId" : "6105",
     "routeId" : "1358",
-    "scheduledDurationMinutes" : 66,
+    "scheduledDurationMinutes" : 64,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -17327,7 +17661,7 @@
     "id" : "1358-2",
     "originStopId" : "739",
     "routeId" : "1358",
-    "scheduledDurationMinutes" : 66,
+    "scheduledDurationMinutes" : 64,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -17616,28 +17950,28 @@
   },
   {
     "adultFullFareCents" : 780,
-    "destinationStopId" : "8320",
+    "destinationStopId" : "1149",
     "direction" : "1",
     "id" : "1385-1",
     "originStopId" : "6082",
     "routeId" : "1385",
-    "scheduledDurationMinutes" : 34,
+    "scheduledDurationMinutes" : 28,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
         "fareCents" : 740
       }
     ],
-    "serviceType" : "R"
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 780,
     "destinationStopId" : "6082",
     "direction" : "2",
     "id" : "1385-2",
-    "originStopId" : "8320",
+    "originStopId" : "1389",
     "routeId" : "1385",
-    "scheduledDurationMinutes" : 34,
+    "scheduledDurationMinutes" : 28,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 7,
@@ -17648,7 +17982,7 @@
         "fareCents" : 650
       }
     ],
-    "serviceType" : "R"
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 980,
@@ -17657,7 +17991,7 @@
     "id" : "1386-1",
     "originStopId" : "6154",
     "routeId" : "1386",
-    "scheduledDurationMinutes" : 51,
+    "scheduledDurationMinutes" : 57,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -17677,7 +18011,7 @@
     "id" : "1386-2",
     "originStopId" : "8230",
     "routeId" : "1386",
-    "scheduledDurationMinutes" : 51,
+    "scheduledDurationMinutes" : 57,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -17777,16 +18111,6 @@
       }
     ],
     "serviceType" : "R"
-  },
-  {
-    "adultFullFareCents" : 510,
-    "destinationStopId" : "1379",
-    "direction" : "1",
-    "id" : "1390-1",
-    "originStopId" : "1379",
-    "routeId" : "1390",
-    "scheduledDurationMinutes" : 19,
-    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 510,
@@ -18131,7 +18455,7 @@
     "id" : "1402-1",
     "originStopId" : "8154",
     "routeId" : "1402",
-    "scheduledDurationMinutes" : 31,
+    "scheduledDurationMinutes" : 29,
     "serviceType" : "R"
   },
   {
@@ -18141,7 +18465,7 @@
     "id" : "1402-2",
     "originStopId" : "8207",
     "routeId" : "1402",
-    "scheduledDurationMinutes" : 31,
+    "scheduledDurationMinutes" : 29,
     "serviceType" : "R"
   },
   {
@@ -18149,9 +18473,9 @@
     "destinationStopId" : "9115",
     "direction" : "1",
     "id" : "1403-1",
-    "originStopId" : "8154",
+    "originStopId" : "8176",
     "routeId" : "1403",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -18162,12 +18486,12 @@
   },
   {
     "adultFullFareCents" : 1020,
-    "destinationStopId" : "8154",
+    "destinationStopId" : "8176",
     "direction" : "2",
     "id" : "1403-2",
     "originStopId" : "9115",
     "routeId" : "1403",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 21,
@@ -18285,26 +18609,6 @@
     "serviceType" : "R"
   },
   {
-    "adultFullFareCents" : 560,
-    "destinationStopId" : "8219",
-    "direction" : "1",
-    "id" : "1409-1",
-    "originStopId" : "8176",
-    "routeId" : "1409",
-    "scheduledDurationMinutes" : 30,
-    "serviceType" : "R"
-  },
-  {
-    "adultFullFareCents" : 560,
-    "destinationStopId" : "8176",
-    "direction" : "2",
-    "id" : "1409-2",
-    "originStopId" : "8219",
-    "routeId" : "1409",
-    "scheduledDurationMinutes" : 30,
-    "serviceType" : "R"
-  },
-  {
     "adultFullFareCents" : 2400,
     "destinationStopId" : "10000110",
     "direction" : "1",
@@ -18355,7 +18659,7 @@
     "id" : "1411-1",
     "originStopId" : "23",
     "routeId" : "1411",
-    "scheduledDurationMinutes" : 65,
+    "scheduledDurationMinutes" : 69,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -18379,7 +18683,7 @@
     "id" : "1412-1",
     "originStopId" : "12989",
     "routeId" : "1412",
-    "scheduledDurationMinutes" : 70,
+    "scheduledDurationMinutes" : 81,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -18571,7 +18875,7 @@
     "id" : "1418-1",
     "originStopId" : "8150",
     "routeId" : "1418",
-    "scheduledDurationMinutes" : 71,
+    "scheduledDurationMinutes" : 70,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -18587,7 +18891,7 @@
     "id" : "1418-2",
     "originStopId" : "739",
     "routeId" : "1418",
-    "scheduledDurationMinutes" : 71,
+    "scheduledDurationMinutes" : 70,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -18607,7 +18911,7 @@
     "id" : "1419-1",
     "originStopId" : "8150",
     "routeId" : "1419",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 64,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -18623,7 +18927,7 @@
     "id" : "1419-2",
     "originStopId" : "1284",
     "routeId" : "1419",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 64,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -18731,7 +19035,7 @@
     "id" : "1423-1",
     "originStopId" : "13064",
     "routeId" : "1423",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 68,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -18881,7 +19185,7 @@
     "id" : "1432-1",
     "originStopId" : "985",
     "routeId" : "1432",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 61,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -18905,7 +19209,7 @@
     "id" : "1432-2",
     "originStopId" : "668",
     "routeId" : "1432",
-    "scheduledDurationMinutes" : 60,
+    "scheduledDurationMinutes" : 61,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -18929,7 +19233,7 @@
     "id" : "1433-1",
     "originStopId" : "9561",
     "routeId" : "1433",
-    "scheduledDurationMinutes" : 58,
+    "scheduledDurationMinutes" : 67,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 20,
@@ -18949,7 +19253,7 @@
     "id" : "1433-2",
     "originStopId" : "449",
     "routeId" : "1433",
-    "scheduledDurationMinutes" : 58,
+    "scheduledDurationMinutes" : 67,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -19199,7 +19503,7 @@
     "id" : "1444-1",
     "originStopId" : "8157",
     "routeId" : "1444",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 73,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -19215,7 +19519,7 @@
     "id" : "1444-2",
     "originStopId" : "12980",
     "routeId" : "1444",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 73,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -19315,7 +19619,7 @@
     "id" : "1457-1",
     "originStopId" : "6521",
     "routeId" : "1457",
-    "scheduledDurationMinutes" : 119,
+    "scheduledDurationMinutes" : 118,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 23,
@@ -19331,7 +19635,7 @@
     "id" : "1457-2",
     "originStopId" : "926",
     "routeId" : "1457",
-    "scheduledDurationMinutes" : 119,
+    "scheduledDurationMinutes" : 118,
     "serviceType" : "NT"
   },
   {
@@ -19341,7 +19645,7 @@
     "id" : "1458-1",
     "originStopId" : "1092",
     "routeId" : "1458",
-    "scheduledDurationMinutes" : 107,
+    "scheduledDurationMinutes" : 105,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 29,
@@ -19357,7 +19661,7 @@
     "id" : "1458-2",
     "originStopId" : "926",
     "routeId" : "1458",
-    "scheduledDurationMinutes" : 107,
+    "scheduledDurationMinutes" : 105,
     "serviceType" : "NT"
   },
   {
@@ -19367,7 +19671,7 @@
     "id" : "1459-1",
     "originStopId" : "9639",
     "routeId" : "1459",
-    "scheduledDurationMinutes" : 80,
+    "scheduledDurationMinutes" : 82,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -19383,7 +19687,7 @@
     "id" : "1459-2",
     "originStopId" : "929",
     "routeId" : "1459",
-    "scheduledDurationMinutes" : 80,
+    "scheduledDurationMinutes" : 82,
     "serviceType" : "N"
   },
   {
@@ -19897,7 +20201,7 @@
     "id" : "1491-1",
     "originStopId" : "794",
     "routeId" : "1491",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -19917,7 +20221,7 @@
     "id" : "1491-2",
     "originStopId" : "513",
     "routeId" : "1491",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -19937,7 +20241,7 @@
     "id" : "1492-1",
     "originStopId" : "7016",
     "routeId" : "1492",
-    "scheduledDurationMinutes" : 52,
+    "scheduledDurationMinutes" : 45,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -19957,7 +20261,7 @@
     "id" : "1492-2",
     "originStopId" : "10370",
     "routeId" : "1492",
-    "scheduledDurationMinutes" : 52,
+    "scheduledDurationMinutes" : 45,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -20077,7 +20381,7 @@
     "id" : "1499-1",
     "originStopId" : "1389",
     "routeId" : "1499",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 82,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -20101,7 +20405,7 @@
     "id" : "1499-2",
     "originStopId" : "3027",
     "routeId" : "1499",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 82,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -20239,7 +20543,7 @@
     "id" : "1513-1",
     "originStopId" : "9561",
     "routeId" : "1513",
-    "scheduledDurationMinutes" : 58,
+    "scheduledDurationMinutes" : 79,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -20255,7 +20559,7 @@
     "id" : "1513-2",
     "originStopId" : "457",
     "routeId" : "1513",
-    "scheduledDurationMinutes" : 58,
+    "scheduledDurationMinutes" : 79,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -20279,7 +20583,7 @@
     "id" : "1514-1",
     "originStopId" : "457",
     "routeId" : "1514",
-    "scheduledDurationMinutes" : 57,
+    "scheduledDurationMinutes" : 73,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -20299,7 +20603,7 @@
     "id" : "1515-1",
     "originStopId" : "659",
     "routeId" : "1515",
-    "scheduledDurationMinutes" : 59,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -20481,7 +20785,7 @@
     "id" : "1526-1",
     "originStopId" : "1441",
     "routeId" : "1526",
-    "scheduledDurationMinutes" : 46,
+    "scheduledDurationMinutes" : 47,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -20501,7 +20805,7 @@
     "id" : "1526-2",
     "originStopId" : "82",
     "routeId" : "1526",
-    "scheduledDurationMinutes" : 46,
+    "scheduledDurationMinutes" : 47,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -20635,14 +20939,14 @@
     "id" : "1537-1",
     "originStopId" : "10000142",
     "routeId" : "1537",
-    "scheduledDurationMinutes" : 41,
+    "scheduledDurationMinutes" : 63,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 35,
         "fareCents" : 550
       }
     ],
-    "serviceType" : "R"
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 660,
@@ -20651,7 +20955,7 @@
     "id" : "1538-1",
     "originStopId" : "10000142",
     "routeId" : "1538",
-    "scheduledDurationMinutes" : 38,
+    "scheduledDurationMinutes" : 46,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 7,
@@ -20671,7 +20975,7 @@
     "id" : "1539-1",
     "originStopId" : "10000142",
     "routeId" : "1539",
-    "scheduledDurationMinutes" : 30,
+    "scheduledDurationMinutes" : 38,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 7,
@@ -20691,7 +20995,7 @@
     "id" : "1540-1",
     "originStopId" : "10000142",
     "routeId" : "1540",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 36,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -20715,7 +21019,7 @@
     "id" : "1540-2",
     "originStopId" : "179",
     "routeId" : "1540",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 36,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -20805,7 +21109,7 @@
     "id" : "1547-1",
     "originStopId" : "491",
     "routeId" : "1547",
-    "scheduledDurationMinutes" : 38,
+    "scheduledDurationMinutes" : 37,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -20829,7 +21133,7 @@
     "id" : "1547-2",
     "originStopId" : "179",
     "routeId" : "1547",
-    "scheduledDurationMinutes" : 38,
+    "scheduledDurationMinutes" : 37,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -20840,16 +21144,6 @@
         "fareCents" : 560
       }
     ],
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 710,
-    "destinationStopId" : "8060",
-    "direction" : "1",
-    "id" : "1550-1",
-    "originStopId" : "3027",
-    "routeId" : "1550",
-    "scheduledDurationMinutes" : 53,
     "serviceType" : "T"
   },
   {
@@ -20885,7 +21179,7 @@
     "id" : "1555-1",
     "originStopId" : "457",
     "routeId" : "1555",
-    "scheduledDurationMinutes" : 31,
+    "scheduledDurationMinutes" : 29,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -20901,7 +21195,7 @@
     "id" : "1555-2",
     "originStopId" : "481",
     "routeId" : "1555",
-    "scheduledDurationMinutes" : 31,
+    "scheduledDurationMinutes" : 29,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -20947,14 +21241,14 @@
     "id" : "1561-1",
     "originStopId" : "395",
     "routeId" : "1561",
-    "scheduledDurationMinutes" : 52,
+    "scheduledDurationMinutes" : 51,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
         "fareCents" : 480
       }
     ],
-    "serviceType" : "R"
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 500,
@@ -21017,7 +21311,7 @@
     "id" : "1565-1",
     "originStopId" : "8250",
     "routeId" : "1565",
-    "scheduledDurationMinutes" : 49,
+    "scheduledDurationMinutes" : 45,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -21093,7 +21387,7 @@
     "id" : "1572-1",
     "originStopId" : "10370",
     "routeId" : "1572",
-    "scheduledDurationMinutes" : 38,
+    "scheduledDurationMinutes" : 37,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -21117,7 +21411,7 @@
     "id" : "1572-2",
     "originStopId" : "179",
     "routeId" : "1572",
-    "scheduledDurationMinutes" : 38,
+    "scheduledDurationMinutes" : 37,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -21176,26 +21470,6 @@
         "fareCents" : 520
       }
     ],
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1170,
-    "destinationStopId" : "10010",
-    "direction" : "1",
-    "id" : "1576-1",
-    "originStopId" : "1441",
-    "routeId" : "1576",
-    "scheduledDurationMinutes" : 51,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1170,
-    "destinationStopId" : "1441",
-    "direction" : "2",
-    "id" : "1576-2",
-    "originStopId" : "10010",
-    "routeId" : "1576",
-    "scheduledDurationMinutes" : 51,
     "serviceType" : "T"
   },
   {
@@ -21421,7 +21695,7 @@
     "id" : "1592-1",
     "originStopId" : "1441",
     "routeId" : "1592",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 64,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -21441,7 +21715,7 @@
     "id" : "1592-2",
     "originStopId" : "82",
     "routeId" : "1592",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 64,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -21633,7 +21907,7 @@
     "id" : "1602-1",
     "originStopId" : "513",
     "routeId" : "1602",
-    "scheduledDurationMinutes" : 32,
+    "scheduledDurationMinutes" : 31,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -21649,7 +21923,7 @@
     "id" : "1602-2",
     "originStopId" : "481",
     "routeId" : "1602",
-    "scheduledDurationMinutes" : 32,
+    "scheduledDurationMinutes" : 31,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -21681,7 +21955,7 @@
     "id" : "1604-1",
     "originStopId" : "12533",
     "routeId" : "1604",
-    "scheduledDurationMinutes" : 21,
+    "scheduledDurationMinutes" : 20,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 7,
@@ -21697,7 +21971,7 @@
     "id" : "1604-2",
     "originStopId" : "481",
     "routeId" : "1604",
-    "scheduledDurationMinutes" : 21,
+    "scheduledDurationMinutes" : 20,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -21819,7 +22093,7 @@
     "id" : "1609-1",
     "originStopId" : "559",
     "routeId" : "1609",
-    "scheduledDurationMinutes" : 61,
+    "scheduledDurationMinutes" : 60,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -21847,7 +22121,7 @@
     "id" : "1609-2",
     "originStopId" : "550",
     "routeId" : "1609",
-    "scheduledDurationMinutes" : 61,
+    "scheduledDurationMinutes" : 60,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 24,
@@ -22047,26 +22321,6 @@
     "serviceType" : "NT"
   },
   {
-    "adultFullFareCents" : 1030,
-    "destinationStopId" : "1284",
-    "direction" : "1",
-    "id" : "1620-1",
-    "originStopId" : "10243",
-    "routeId" : "1620",
-    "scheduledDurationMinutes" : 54,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1030,
-    "destinationStopId" : "10243",
-    "direction" : "2",
-    "id" : "1620-2",
-    "originStopId" : "1284",
-    "routeId" : "1620",
-    "scheduledDurationMinutes" : 54,
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 1310,
     "destinationStopId" : "10000002",
     "direction" : "1",
@@ -22145,7 +22399,7 @@
     "id" : "1625-1",
     "originStopId" : "3242",
     "routeId" : "1625",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 51,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -22165,7 +22419,7 @@
     "id" : "1625-2",
     "originStopId" : "1503",
     "routeId" : "1625",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 51,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -22247,7 +22501,7 @@
     "id" : "1631-1",
     "originStopId" : "1546",
     "routeId" : "1631",
-    "scheduledDurationMinutes" : 61,
+    "scheduledDurationMinutes" : 63,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 56,
@@ -22267,7 +22521,7 @@
     "id" : "1632-1",
     "originStopId" : "1546",
     "routeId" : "1632",
-    "scheduledDurationMinutes" : 34,
+    "scheduledDurationMinutes" : 35,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -22531,7 +22785,7 @@
     "id" : "1646-1",
     "originStopId" : "10000110",
     "routeId" : "1646",
-    "scheduledDurationMinutes" : 65,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -22869,7 +23123,7 @@
     "id" : "1664-1",
     "originStopId" : "483",
     "routeId" : "1664",
-    "scheduledDurationMinutes" : 30,
+    "scheduledDurationMinutes" : 32,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 7,
@@ -22885,7 +23139,7 @@
     "id" : "1664-2",
     "originStopId" : "1441",
     "routeId" : "1664",
-    "scheduledDurationMinutes" : 30,
+    "scheduledDurationMinutes" : 32,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -22901,7 +23155,7 @@
     "id" : "1665-1",
     "originStopId" : "10370",
     "routeId" : "1665",
-    "scheduledDurationMinutes" : 81,
+    "scheduledDurationMinutes" : 82,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -22925,7 +23179,7 @@
     "id" : "1665-2",
     "originStopId" : "4097",
     "routeId" : "1665",
-    "scheduledDurationMinutes" : 81,
+    "scheduledDurationMinutes" : 82,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -23009,7 +23263,7 @@
     "id" : "1670-1",
     "originStopId" : "457",
     "routeId" : "1670",
-    "scheduledDurationMinutes" : 68,
+    "scheduledDurationMinutes" : 71,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -23033,7 +23287,7 @@
     "id" : "1670-2",
     "originStopId" : "550",
     "routeId" : "1670",
-    "scheduledDurationMinutes" : 68,
+    "scheduledDurationMinutes" : 71,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 24,
@@ -23281,7 +23535,7 @@
     "id" : "1676-1",
     "originStopId" : "4255",
     "routeId" : "1676",
-    "scheduledDurationMinutes" : 91,
+    "scheduledDurationMinutes" : 139,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 23,
@@ -23301,7 +23555,7 @@
     "id" : "1676-2",
     "originStopId" : "12539",
     "routeId" : "1676",
-    "scheduledDurationMinutes" : 91,
+    "scheduledDurationMinutes" : 139,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -23325,7 +23579,7 @@
     "id" : "1677-1",
     "originStopId" : "10000231",
     "routeId" : "1677",
-    "scheduledDurationMinutes" : 82,
+    "scheduledDurationMinutes" : 128,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -23577,7 +23831,7 @@
     "id" : "1683-1",
     "originStopId" : "10000231",
     "routeId" : "1683",
-    "scheduledDurationMinutes" : 115,
+    "scheduledDurationMinutes" : 118,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -23605,7 +23859,7 @@
     "id" : "1683-2",
     "originStopId" : "8154",
     "routeId" : "1683",
-    "scheduledDurationMinutes" : 115,
+    "scheduledDurationMinutes" : 118,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -23811,7 +24065,7 @@
     "id" : "1696-1",
     "originStopId" : "4025",
     "routeId" : "1696",
-    "scheduledDurationMinutes" : 123,
+    "scheduledDurationMinutes" : 111,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 24,
@@ -23831,7 +24085,7 @@
     "id" : "1696-2",
     "originStopId" : "929",
     "routeId" : "1696",
-    "scheduledDurationMinutes" : 123,
+    "scheduledDurationMinutes" : 111,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 20,
@@ -24019,7 +24273,7 @@
     "id" : "1703-1",
     "originStopId" : "513",
     "routeId" : "1703",
-    "scheduledDurationMinutes" : 38,
+    "scheduledDurationMinutes" : 45,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -24035,7 +24289,7 @@
     "id" : "1703-2",
     "originStopId" : "7133",
     "routeId" : "1703",
-    "scheduledDurationMinutes" : 38,
+    "scheduledDurationMinutes" : 45,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -24119,7 +24373,7 @@
     "id" : "1709-1",
     "originStopId" : "457",
     "routeId" : "1709",
-    "scheduledDurationMinutes" : 34,
+    "scheduledDurationMinutes" : 37,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -24135,7 +24389,7 @@
     "id" : "1709-2",
     "originStopId" : "125",
     "routeId" : "1709",
-    "scheduledDurationMinutes" : 34,
+    "scheduledDurationMinutes" : 37,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -24251,7 +24505,7 @@
     "id" : "1716-1",
     "originStopId" : "360",
     "routeId" : "1716",
-    "scheduledDurationMinutes" : 35,
+    "scheduledDurationMinutes" : 45,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -24535,46 +24789,6 @@
     "routeId" : "1738",
     "scheduledDurationMinutes" : 7,
     "serviceType" : "N"
-  },
-  {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "82",
-    "direction" : "1",
-    "id" : "1739-1",
-    "originStopId" : "1441",
-    "routeId" : "1739",
-    "scheduledDurationMinutes" : 58,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "1441",
-    "direction" : "2",
-    "id" : "1739-2",
-    "originStopId" : "82",
-    "routeId" : "1739",
-    "scheduledDurationMinutes" : 58,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "82",
-    "direction" : "1",
-    "id" : "1740-1",
-    "originStopId" : "1441",
-    "routeId" : "1740",
-    "scheduledDurationMinutes" : 53,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "1441",
-    "direction" : "2",
-    "id" : "1740-2",
-    "originStopId" : "82",
-    "routeId" : "1740",
-    "scheduledDurationMinutes" : 53,
-    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 1210,
@@ -25145,7 +25359,7 @@
     "id" : "1769-1",
     "originStopId" : "8250",
     "routeId" : "1769",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 61,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -25161,7 +25375,7 @@
     "id" : "1769-2",
     "originStopId" : "468",
     "routeId" : "1769",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 61,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 2,
@@ -25863,7 +26077,7 @@
     "id" : "1815-1",
     "originStopId" : "12505",
     "routeId" : "1815",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 95,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -25883,7 +26097,7 @@
     "id" : "1815-2",
     "originStopId" : "6150",
     "routeId" : "1815",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 95,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -26043,7 +26257,7 @@
     "id" : "1855-1",
     "originStopId" : "9901",
     "routeId" : "1855",
-    "scheduledDurationMinutes" : 53,
+    "scheduledDurationMinutes" : 50,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 5,
@@ -26059,7 +26273,7 @@
     "id" : "1855-2",
     "originStopId" : "12729",
     "routeId" : "1855",
-    "scheduledDurationMinutes" : 53,
+    "scheduledDurationMinutes" : 50,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -26111,7 +26325,7 @@
     "id" : "1871-1",
     "originStopId" : "9854",
     "routeId" : "1871",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 44,
     "serviceType" : "R"
   },
   {
@@ -26120,7 +26334,7 @@
     "id" : "1871-2",
     "originStopId" : "1196",
     "routeId" : "1871",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 44,
     "serviceType" : "R"
   },
   {
@@ -26537,7 +26751,7 @@
     "id" : "1951-1",
     "originStopId" : "9843",
     "routeId" : "1951",
-    "scheduledDurationMinutes" : 78,
+    "scheduledDurationMinutes" : 83,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -26557,7 +26771,7 @@
     "id" : "1951-2",
     "originStopId" : "10000204",
     "routeId" : "1951",
-    "scheduledDurationMinutes" : 78,
+    "scheduledDurationMinutes" : 83,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -26755,7 +26969,7 @@
     "originStopId" : "12894",
     "routeId" : "1971",
     "scheduledDurationMinutes" : 67,
-    "serviceType" : "NT"
+    "serviceType" : "R"
   },
   {
     "destinationStopId" : "12743",
@@ -26943,7 +27157,7 @@
     "id" : "1992-1",
     "originStopId" : "12726",
     "routeId" : "1992",
-    "scheduledDurationMinutes" : 44,
+    "scheduledDurationMinutes" : 65,
     "serviceType" : "N"
   },
   {
@@ -26952,7 +27166,7 @@
     "id" : "1992-2",
     "originStopId" : "12743",
     "routeId" : "1992",
-    "scheduledDurationMinutes" : 44,
+    "scheduledDurationMinutes" : 65,
     "serviceType" : "N"
   },
   {
@@ -26994,20 +27208,20 @@
   {
     "destinationStopId" : "12743",
     "direction" : "1",
-    "id" : "1997-1",
-    "originStopId" : "6690",
-    "routeId" : "1997",
-    "scheduledDurationMinutes" : 6,
-    "serviceType" : "R"
+    "id" : "1999-1",
+    "originStopId" : "12351",
+    "routeId" : "1999",
+    "scheduledDurationMinutes" : 38,
+    "serviceType" : "T"
   },
   {
-    "destinationStopId" : "6690",
+    "destinationStopId" : "12351",
     "direction" : "2",
-    "id" : "1997-2",
+    "id" : "1999-2",
     "originStopId" : "12743",
-    "routeId" : "1997",
-    "scheduledDurationMinutes" : 6,
-    "serviceType" : "R"
+    "routeId" : "1999",
+    "scheduledDurationMinutes" : 38,
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 930,
@@ -27158,12 +27372,12 @@
   },
   {
     "adultFullFareCents" : 1030,
-    "destinationStopId" : "1284",
+    "destinationStopId" : "13064",
     "direction" : "1",
     "id" : "8090-1",
-    "originStopId" : "8143",
+    "originStopId" : "13064",
     "routeId" : "8090",
-    "scheduledDurationMinutes" : 69,
+    "scheduledDurationMinutes" : 49,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 23,
@@ -27178,22 +27392,12 @@
   },
   {
     "adultFullFareCents" : 1030,
-    "destinationStopId" : "8143",
-    "direction" : "2",
-    "id" : "8090-2",
-    "originStopId" : "1284",
-    "routeId" : "8090",
-    "scheduledDurationMinutes" : 69,
-    "serviceType" : "R"
-  },
-  {
-    "adultFullFareCents" : 1030,
     "destinationStopId" : "1284",
     "direction" : "1",
     "id" : "8091-1",
     "originStopId" : "10243",
     "routeId" : "8091",
-    "scheduledDurationMinutes" : 56,
+    "scheduledDurationMinutes" : 54,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -27236,12 +27440,12 @@
   },
   {
     "adultFullFareCents" : 710,
-    "destinationStopId" : "10282",
+    "destinationStopId" : "10000297",
     "direction" : "1",
     "id" : "8093-1",
     "originStopId" : "1146",
     "routeId" : "8093",
-    "scheduledDurationMinutes" : 23,
+    "scheduledDurationMinutes" : 24,
     "serviceType" : "T"
   },
   {
@@ -27303,7 +27507,7 @@
     "id" : "8099-1",
     "originStopId" : "9806",
     "routeId" : "8099",
-    "scheduledDurationMinutes" : 79,
+    "scheduledDurationMinutes" : 70,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -27367,7 +27571,7 @@
     "id" : "8102-1",
     "originStopId" : "457",
     "routeId" : "8102",
-    "scheduledDurationMinutes" : 50,
+    "scheduledDurationMinutes" : 62,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -27415,26 +27619,6 @@
       }
     ],
     "serviceType" : "R"
-  },
-  {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "82",
-    "direction" : "1",
-    "id" : "8109-1",
-    "originStopId" : "1441",
-    "routeId" : "8109",
-    "scheduledDurationMinutes" : 53,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "1441",
-    "direction" : "2",
-    "id" : "8109-2",
-    "originStopId" : "82",
-    "routeId" : "8109",
-    "scheduledDurationMinutes" : 53,
-    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 1210,
@@ -28305,9 +28489,9 @@
     "destinationStopId" : "8229",
     "direction" : "1",
     "id" : "8163-1",
-    "originStopId" : "9707",
+    "originStopId" : "9720",
     "routeId" : "8163",
-    "scheduledDurationMinutes" : 69,
+    "scheduledDurationMinutes" : 81,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -28322,12 +28506,12 @@
   },
   {
     "adultFullFareCents" : 1150,
-    "destinationStopId" : "9708",
+    "destinationStopId" : "13318",
     "direction" : "2",
     "id" : "8163-2",
     "originStopId" : "8229",
     "routeId" : "8163",
-    "scheduledDurationMinutes" : 69,
+    "scheduledDurationMinutes" : 81,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -28384,12 +28568,12 @@
   },
   {
     "adultFullFareCents" : 510,
-    "destinationStopId" : "6630",
+    "destinationStopId" : "10000378",
     "direction" : "1",
     "id" : "8167-1",
-    "originStopId" : "6630",
+    "originStopId" : "10000377",
     "routeId" : "8167",
-    "scheduledDurationMinutes" : 32,
+    "scheduledDurationMinutes" : 52,
     "serviceType" : "T"
   },
   {
@@ -28627,7 +28811,7 @@
     "id" : "8179-1",
     "originStopId" : "12924",
     "routeId" : "8179",
-    "scheduledDurationMinutes" : 53,
+    "scheduledDurationMinutes" : 65,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -28737,42 +28921,6 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 2260,
-    "destinationStopId" : "6690",
-    "direction" : "1",
-    "id" : "8183-1",
-    "originStopId" : "985",
-    "routeId" : "8183",
-    "scheduledDurationMinutes" : 68,
-    "sectionFareTiers" : [
-      {
-        "boardingStopSequence" : 5,
-        "fareCents" : 1370
-      },
-      {
-        "boardingStopSequence" : 31,
-        "fareCents" : 1130
-      }
-    ],
-    "serviceType" : "N"
-  },
-  {
-    "adultFullFareCents" : 2260,
-    "destinationStopId" : "985",
-    "direction" : "2",
-    "id" : "8183-2",
-    "originStopId" : "6690",
-    "routeId" : "8183",
-    "scheduledDurationMinutes" : 68,
-    "sectionFareTiers" : [
-      {
-        "boardingStopSequence" : 4,
-        "fareCents" : 1370
-      }
-    ],
-    "serviceType" : "N"
-  },
-  {
     "adultFullFareCents" : 490,
     "destinationStopId" : "847",
     "direction" : "1",
@@ -28869,7 +29017,7 @@
     "id" : "8194-1",
     "originStopId" : "395",
     "routeId" : "8194",
-    "scheduledDurationMinutes" : 59,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -28885,7 +29033,7 @@
     "id" : "8194-2",
     "originStopId" : "8225",
     "routeId" : "8194",
-    "scheduledDurationMinutes" : 59,
+    "scheduledDurationMinutes" : 58,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -28999,7 +29147,7 @@
     "id" : "8198-1",
     "originStopId" : "13214",
     "routeId" : "8198",
-    "scheduledDurationMinutes" : 56,
+    "scheduledDurationMinutes" : 52,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 27,
@@ -29089,7 +29237,7 @@
     "id" : "8203-1",
     "originStopId" : "13207",
     "routeId" : "8203",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 76,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -29105,7 +29253,7 @@
     "id" : "8203-2",
     "originStopId" : "13341",
     "routeId" : "8203",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 76,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -29245,7 +29393,7 @@
     "id" : "8210-1",
     "originStopId" : "8306",
     "routeId" : "8210",
-    "scheduledDurationMinutes" : 39,
+    "scheduledDurationMinutes" : 38,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -29260,7 +29408,7 @@
         "fareCents" : 460
       }
     ],
-    "serviceType" : "NT"
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 1250,
@@ -29531,7 +29679,7 @@
     "id" : "8230-1",
     "originStopId" : "9438",
     "routeId" : "8230",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 63,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -29547,7 +29695,7 @@
     "id" : "8230-2",
     "originStopId" : "13074",
     "routeId" : "8230",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 63,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -29640,7 +29788,7 @@
     "id" : "8239-1",
     "originStopId" : "12726",
     "routeId" : "8239",
-    "scheduledDurationMinutes" : 43,
+    "scheduledDurationMinutes" : 65,
     "serviceType" : "R"
   },
   {
@@ -29649,7 +29797,7 @@
     "id" : "8239-2",
     "originStopId" : "12743",
     "routeId" : "8239",
-    "scheduledDurationMinutes" : 43,
+    "scheduledDurationMinutes" : 65,
     "serviceType" : "R"
   },
   {
@@ -29831,7 +29979,7 @@
     "id" : "8247-1",
     "originStopId" : "8150",
     "routeId" : "8247",
-    "scheduledDurationMinutes" : 58,
+    "scheduledDurationMinutes" : 60,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -29847,7 +29995,7 @@
     "id" : "8248-1",
     "originStopId" : "8150",
     "routeId" : "8248",
-    "scheduledDurationMinutes" : 51,
+    "scheduledDurationMinutes" : 52,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -30405,7 +30553,7 @@
     "id" : "8279-1",
     "originStopId" : "1334",
     "routeId" : "8279",
-    "scheduledDurationMinutes" : 104,
+    "scheduledDurationMinutes" : 130,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -30429,7 +30577,7 @@
     "id" : "8279-2",
     "originStopId" : "10000258",
     "routeId" : "8279",
-    "scheduledDurationMinutes" : 104,
+    "scheduledDurationMinutes" : 130,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 21,
@@ -30541,7 +30689,7 @@
     "id" : "8288-1",
     "originStopId" : "13214",
     "routeId" : "8288",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 35,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -30982,7 +31130,7 @@
     "id" : "8318-1",
     "originStopId" : "6181",
     "routeId" : "8318",
-    "scheduledDurationMinutes" : 56,
+    "scheduledDurationMinutes" : 88,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -31056,12 +31204,12 @@
     "id" : "8324-1",
     "originStopId" : "926",
     "routeId" : "8324",
-    "scheduledDurationMinutes" : 29,
-    "serviceType" : "R"
+    "scheduledDurationMinutes" : 37,
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 370,
-    "destinationStopId" : "10000220",
+    "destinationStopId" : "10355",
     "direction" : "1",
     "id" : "8326-1",
     "originStopId" : "926",
@@ -31536,7 +31684,7 @@
     "id" : "8359-1",
     "originStopId" : "13214",
     "routeId" : "8359",
-    "scheduledDurationMinutes" : 13,
+    "scheduledDurationMinutes" : 11,
     "serviceType" : "T"
   },
   {
@@ -31634,7 +31782,7 @@
     "id" : "8365-1",
     "originStopId" : "1253",
     "routeId" : "8365",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 98,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -31650,7 +31798,7 @@
     "id" : "8365-2",
     "originStopId" : "8207",
     "routeId" : "8365",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 98,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -31770,7 +31918,7 @@
     "id" : "8374-1",
     "originStopId" : "9435",
     "routeId" : "8374",
-    "scheduledDurationMinutes" : 12,
+    "scheduledDurationMinutes" : 11,
     "serviceType" : "T"
   },
   {
@@ -31780,7 +31928,7 @@
     "id" : "8376-1",
     "originStopId" : "9839",
     "routeId" : "8376",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 78,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -31796,7 +31944,7 @@
     "id" : "8376-2",
     "originStopId" : "8207",
     "routeId" : "8376",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 78,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 8,
@@ -32440,7 +32588,7 @@
     "id" : "8413-1",
     "originStopId" : "6299",
     "routeId" : "8413",
-    "scheduledDurationMinutes" : 89,
+    "scheduledDurationMinutes" : 92,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -32456,7 +32604,7 @@
     "id" : "8413-2",
     "originStopId" : "13341",
     "routeId" : "8413",
-    "scheduledDurationMinutes" : 89,
+    "scheduledDurationMinutes" : 92,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 28,
@@ -32472,7 +32620,7 @@
     "id" : "8414-1",
     "originStopId" : "13341",
     "routeId" : "8414",
-    "scheduledDurationMinutes" : 82,
+    "scheduledDurationMinutes" : 75,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -32488,7 +32636,7 @@
     "id" : "8415-1",
     "originStopId" : "13341",
     "routeId" : "8415",
-    "scheduledDurationMinutes" : 71,
+    "scheduledDurationMinutes" : 70,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 20,
@@ -32567,7 +32715,7 @@
     "id" : "8426-1",
     "originStopId" : "13075",
     "routeId" : "8426",
-    "scheduledDurationMinutes" : 20,
+    "scheduledDurationMinutes" : 22,
     "serviceType" : "T"
   },
   {
@@ -32575,9 +32723,9 @@
     "destinationStopId" : "929",
     "direction" : "1",
     "id" : "8427-1",
-    "originStopId" : "4175",
+    "originStopId" : "12751",
     "routeId" : "8427",
-    "scheduledDurationMinutes" : 106,
+    "scheduledDurationMinutes" : 118,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 23,
@@ -32592,12 +32740,12 @@
   },
   {
     "adultFullFareCents" : 3460,
-    "destinationStopId" : "4175",
+    "destinationStopId" : "12751",
     "direction" : "2",
     "id" : "8427-2",
     "originStopId" : "929",
     "routeId" : "8427",
-    "scheduledDurationMinutes" : 106,
+    "scheduledDurationMinutes" : 118,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 3,
@@ -32637,7 +32785,7 @@
     "id" : "8431-1",
     "originStopId" : "10347",
     "routeId" : "8431",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 84,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -32653,7 +32801,7 @@
     "id" : "8431-2",
     "originStopId" : "13348",
     "routeId" : "8431",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 84,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -32813,7 +32961,7 @@
     "id" : "8448-1",
     "originStopId" : "457",
     "routeId" : "8448",
-    "scheduledDurationMinutes" : 63,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -32837,7 +32985,7 @@
     "id" : "8448-2",
     "originStopId" : "9561",
     "routeId" : "8448",
-    "scheduledDurationMinutes" : 63,
+    "scheduledDurationMinutes" : 66,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -32853,7 +33001,7 @@
     "id" : "8449-1",
     "originStopId" : "457",
     "routeId" : "8449",
-    "scheduledDurationMinutes" : 70,
+    "scheduledDurationMinutes" : 72,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 15,
@@ -32877,7 +33025,7 @@
     "id" : "8449-2",
     "originStopId" : "9561",
     "routeId" : "8449",
-    "scheduledDurationMinutes" : 70,
+    "scheduledDurationMinutes" : 72,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -32893,7 +33041,7 @@
     "id" : "8455-1",
     "originStopId" : "457",
     "routeId" : "8455",
-    "scheduledDurationMinutes" : 25,
+    "scheduledDurationMinutes" : 24,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 11,
@@ -32949,7 +33097,7 @@
     "id" : "8468-1",
     "originStopId" : "794",
     "routeId" : "8468",
-    "scheduledDurationMinutes" : 66,
+    "scheduledDurationMinutes" : 69,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 18,
@@ -32969,7 +33117,7 @@
     "id" : "8468-2",
     "originStopId" : "513",
     "routeId" : "8468",
-    "scheduledDurationMinutes" : 66,
+    "scheduledDurationMinutes" : 69,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -32989,7 +33137,7 @@
     "id" : "8469-1",
     "originStopId" : "9971",
     "routeId" : "8469",
-    "scheduledDurationMinutes" : 35,
+    "scheduledDurationMinutes" : 34,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 1,
@@ -33005,7 +33153,7 @@
     "id" : "8469-2",
     "originStopId" : "12729",
     "routeId" : "8469",
-    "scheduledDurationMinutes" : 35,
+    "scheduledDurationMinutes" : 34,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 6,
@@ -33021,7 +33169,7 @@
     "id" : "8470-1",
     "originStopId" : "853",
     "routeId" : "8470",
-    "scheduledDurationMinutes" : 63,
+    "scheduledDurationMinutes" : 62,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -33045,7 +33193,7 @@
     "id" : "8470-2",
     "originStopId" : "668",
     "routeId" : "8470",
-    "scheduledDurationMinutes" : 63,
+    "scheduledDurationMinutes" : 62,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -33465,7 +33613,7 @@
     "id" : "8492-1",
     "originStopId" : "13214",
     "routeId" : "8492",
-    "scheduledDurationMinutes" : 41,
+    "scheduledDurationMinutes" : 38,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -33481,7 +33629,7 @@
     "id" : "8492-2",
     "originStopId" : "8207",
     "routeId" : "8492",
-    "scheduledDurationMinutes" : 41,
+    "scheduledDurationMinutes" : 38,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -33557,7 +33705,7 @@
     "id" : "8497-1",
     "originStopId" : "6065",
     "routeId" : "8497",
-    "scheduledDurationMinutes" : 41,
+    "scheduledDurationMinutes" : 39,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 9,
@@ -33621,9 +33769,9 @@
     "destinationStopId" : "13371",
     "direction" : "1",
     "id" : "8503-1",
-    "originStopId" : "1244",
+    "originStopId" : "10000413",
     "routeId" : "8503",
-    "scheduledDurationMinutes" : 77,
+    "scheduledDurationMinutes" : 65,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -33685,7 +33833,7 @@
     "id" : "8509-1",
     "originStopId" : "13214",
     "routeId" : "8509",
-    "scheduledDurationMinutes" : 24,
+    "scheduledDurationMinutes" : 21,
     "serviceType" : "T"
   },
   {
@@ -33979,7 +34127,7 @@
     "id" : "8525-1",
     "originStopId" : "9720",
     "routeId" : "8525",
-    "scheduledDurationMinutes" : 82,
+    "scheduledDurationMinutes" : 89,
     "serviceType" : "T"
   },
   {
@@ -33989,7 +34137,7 @@
     "id" : "8525-2",
     "originStopId" : "8229",
     "routeId" : "8525",
-    "scheduledDurationMinutes" : 82,
+    "scheduledDurationMinutes" : 89,
     "serviceType" : "T"
   },
   {
@@ -34350,16 +34498,6 @@
         "fareCents" : 580
       }
     ],
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 580,
-    "destinationStopId" : "1406",
-    "direction" : "1",
-    "id" : "8549-1",
-    "originStopId" : "9019",
-    "routeId" : "8549",
-    "scheduledDurationMinutes" : 43,
     "serviceType" : "T"
   },
   {
@@ -34903,43 +35041,13 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "1441",
-    "direction" : "1",
-    "id" : "8583-1",
-    "originStopId" : "3225",
-    "routeId" : "8583",
-    "scheduledDurationMinutes" : 58,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "1441",
-    "direction" : "1",
-    "id" : "8584-1",
-    "originStopId" : "3225",
-    "routeId" : "8584",
-    "scheduledDurationMinutes" : 53,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 1140,
-    "destinationStopId" : "1441",
-    "direction" : "1",
-    "id" : "8585-1",
-    "originStopId" : "3225",
-    "routeId" : "8585",
-    "scheduledDurationMinutes" : 54,
-    "serviceType" : "NT"
-  },
-  {
     "adultFullFareCents" : 1170,
     "destinationStopId" : "1441",
     "direction" : "1",
     "id" : "8586-1",
     "originStopId" : "3225",
     "routeId" : "8586",
-    "scheduledDurationMinutes" : 62,
+    "scheduledDurationMinutes" : 63,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
@@ -35055,7 +35163,7 @@
     "id" : "8590-1",
     "originStopId" : "3225",
     "routeId" : "8590",
-    "scheduledDurationMinutes" : 49,
+    "scheduledDurationMinutes" : 54,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 13,
@@ -35091,7 +35199,7 @@
     "id" : "8593-1",
     "originStopId" : "13126",
     "routeId" : "8593",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 36,
     "serviceType" : "R"
   },
   {
@@ -35101,7 +35209,7 @@
     "id" : "8593-2",
     "originStopId" : "7103",
     "routeId" : "8593",
-    "scheduledDurationMinutes" : 37,
+    "scheduledDurationMinutes" : 36,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -35379,22 +35487,6 @@
     "serviceType" : "NT"
   },
   {
-    "adultFullFareCents" : 1540,
-    "destinationStopId" : "9849",
-    "direction" : "1",
-    "id" : "8608-1",
-    "originStopId" : "6609",
-    "routeId" : "8608",
-    "scheduledDurationMinutes" : 65,
-    "sectionFareTiers" : [
-      {
-        "boardingStopSequence" : 5,
-        "fareCents" : 570
-      }
-    ],
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 680,
     "destinationStopId" : "1503",
     "direction" : "1",
@@ -35435,7 +35527,7 @@
     "destinationStopId" : "9501",
     "direction" : "1",
     "id" : "8611-1",
-    "originStopId" : "9839",
+    "originStopId" : "9837",
     "routeId" : "8611",
     "scheduledDurationMinutes" : 50,
     "sectionFareTiers" : [
@@ -35694,16 +35786,6 @@
         "fareCents" : 510
       }
     ],
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 970,
-    "destinationStopId" : "559",
-    "direction" : "1",
-    "id" : "8629-1",
-    "originStopId" : "550",
-    "routeId" : "8629",
-    "scheduledDurationMinutes" : 44,
     "serviceType" : "T"
   },
   {
@@ -36005,7 +36087,7 @@
     "id" : "8653-1",
     "originStopId" : "457",
     "routeId" : "8653",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 68,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 14,
@@ -36029,7 +36111,7 @@
     "id" : "8653-2",
     "originStopId" : "550",
     "routeId" : "8653",
-    "scheduledDurationMinutes" : 64,
+    "scheduledDurationMinutes" : 68,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 24,
@@ -36163,7 +36245,7 @@
     "id" : "8666-1",
     "originStopId" : "8348",
     "routeId" : "8666",
-    "scheduledDurationMinutes" : 117,
+    "scheduledDurationMinutes" : 113,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -36178,7 +36260,7 @@
         "fareCents" : 420
       }
     ],
-    "serviceType" : "R"
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 1860,
@@ -36187,7 +36269,7 @@
     "id" : "8666-2",
     "originStopId" : "929",
     "routeId" : "8666",
-    "scheduledDurationMinutes" : 117,
+    "scheduledDurationMinutes" : 113,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -36198,7 +36280,7 @@
         "fareCents" : 500
       }
     ],
-    "serviceType" : "R"
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 2080,
@@ -36289,9 +36371,9 @@
     "destinationStopId" : "6525",
     "direction" : "1",
     "id" : "8677-1",
-    "originStopId" : "13336",
+    "originStopId" : "10000417",
     "routeId" : "8677",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 125,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 21,
@@ -36302,12 +36384,12 @@
   },
   {
     "adultFullFareCents" : 1690,
-    "destinationStopId" : "12591",
+    "destinationStopId" : "10000417",
     "direction" : "2",
     "id" : "8677-2",
     "originStopId" : "6525",
     "routeId" : "8677",
-    "scheduledDurationMinutes" : 75,
+    "scheduledDurationMinutes" : 125,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -36571,7 +36653,7 @@
     "id" : "8696-1",
     "originStopId" : "13293",
     "routeId" : "8696",
-    "scheduledDurationMinutes" : 25,
+    "scheduledDurationMinutes" : 20,
     "serviceType" : "T"
   },
   {
@@ -36737,7 +36819,7 @@
     "id" : "8706-1",
     "originStopId" : "10000219",
     "routeId" : "8706",
-    "scheduledDurationMinutes" : 36,
+    "scheduledDurationMinutes" : 39,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 10,
@@ -36753,7 +36835,7 @@
     "id" : "8706-2",
     "originStopId" : "12796",
     "routeId" : "8706",
-    "scheduledDurationMinutes" : 36,
+    "scheduledDurationMinutes" : 39,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 4,
@@ -36818,7 +36900,7 @@
     "id" : "8710-1",
     "originStopId" : "13075",
     "routeId" : "8710",
-    "scheduledDurationMinutes" : 38,
+    "scheduledDurationMinutes" : 39,
     "serviceType" : "T"
   },
   {
@@ -36890,22 +36972,6 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 1690,
-    "destinationStopId" : "6609",
-    "direction" : "1",
-    "id" : "8717-1",
-    "originStopId" : "9839",
-    "routeId" : "8717",
-    "scheduledDurationMinutes" : 53,
-    "sectionFareTiers" : [
-      {
-        "boardingStopSequence" : 9,
-        "fareCents" : 430
-      }
-    ],
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 1880,
     "destinationStopId" : "13371",
     "direction" : "1",
@@ -36955,18 +37021,18 @@
     "destinationStopId" : "12743",
     "direction" : "1",
     "id" : "8722-1",
-    "originStopId" : "9629",
+    "originStopId" : "12760",
     "routeId" : "8722",
-    "scheduledDurationMinutes" : 35,
+    "scheduledDurationMinutes" : 47,
     "serviceType" : "T"
   },
   {
-    "destinationStopId" : "9629",
-    "direction" : "2",
-    "id" : "8722-2",
+    "destinationStopId" : "9639",
+    "direction" : "1",
+    "id" : "8723-1",
     "originStopId" : "12743",
-    "routeId" : "8722",
-    "scheduledDurationMinutes" : 35,
+    "routeId" : "8723",
+    "scheduledDurationMinutes" : 52,
     "serviceType" : "T"
   },
   {
@@ -36977,24 +37043,6 @@
     "routeId" : "8724",
     "scheduledDurationMinutes" : 67,
     "serviceType" : "NT"
-  },
-  {
-    "destinationStopId" : "1326",
-    "direction" : "1",
-    "id" : "8725-1",
-    "originStopId" : "12743",
-    "routeId" : "8725",
-    "scheduledDurationMinutes" : 67,
-    "serviceType" : "NT"
-  },
-  {
-    "destinationStopId" : "1326",
-    "direction" : "1",
-    "id" : "8726-1",
-    "originStopId" : "12743",
-    "routeId" : "8726",
-    "scheduledDurationMinutes" : 61,
-    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 3670,
@@ -37133,16 +37181,6 @@
     "serviceType" : "T"
   },
   {
-    "adultFullFareCents" : 600,
-    "destinationStopId" : "13334",
-    "direction" : "1",
-    "id" : "8732-1",
-    "originStopId" : "10000355",
-    "routeId" : "8732",
-    "scheduledDurationMinutes" : 35,
-    "serviceType" : "T"
-  },
-  {
     "adultFullFareCents" : 2080,
     "destinationStopId" : "1326",
     "direction" : "1",
@@ -37232,22 +37270,12 @@
   },
   {
     "adultFullFareCents" : 2010,
-    "destinationStopId" : "4025",
+    "destinationStopId" : "4028",
     "direction" : "1",
     "id" : "8743-1",
     "originStopId" : "8306",
     "routeId" : "8743",
-    "scheduledDurationMinutes" : 48,
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 2010,
-    "destinationStopId" : "10000183",
-    "direction" : "2",
-    "id" : "8743-2",
-    "originStopId" : "4025",
-    "routeId" : "8743",
-    "scheduledDurationMinutes" : 48,
+    "scheduledDurationMinutes" : 60,
     "serviceType" : "T"
   },
   {
@@ -37747,14 +37775,14 @@
     "id" : "8765-1",
     "originStopId" : "13126",
     "routeId" : "8765",
-    "scheduledDurationMinutes" : 41,
+    "scheduledDurationMinutes" : 50,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 27,
         "fareCents" : 570
       }
     ],
-    "serviceType" : "R"
+    "serviceType" : "T"
   },
   {
     "adultFullFareCents" : 1150,
@@ -38047,7 +38075,7 @@
     "id" : "8790-1",
     "originStopId" : "8029",
     "routeId" : "8790",
-    "scheduledDurationMinutes" : 67,
+    "scheduledDurationMinutes" : 98,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 17,
@@ -38063,7 +38091,7 @@
     "id" : "8791-1",
     "originStopId" : "10000156",
     "routeId" : "8791",
-    "scheduledDurationMinutes" : 34,
+    "scheduledDurationMinutes" : 35,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 16,
@@ -38119,7 +38147,7 @@
     "id" : "8794-1",
     "originStopId" : "13064",
     "routeId" : "8794",
-    "scheduledDurationMinutes" : 57,
+    "scheduledDurationMinutes" : 59,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 32,
@@ -38135,7 +38163,7 @@
     "id" : "8795-1",
     "originStopId" : "13064",
     "routeId" : "8795",
-    "scheduledDurationMinutes" : 57,
+    "scheduledDurationMinutes" : 105,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 32,
@@ -38151,23 +38179,13 @@
     "id" : "8796-1",
     "originStopId" : "10000408",
     "routeId" : "8796",
-    "scheduledDurationMinutes" : 89,
+    "scheduledDurationMinutes" : 88,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 19,
         "fareCents" : 630
       }
     ],
-    "serviceType" : "T"
-  },
-  {
-    "adultFullFareCents" : 580,
-    "destinationStopId" : "13311",
-    "direction" : "1",
-    "id" : "8797-1",
-    "originStopId" : "13162",
-    "routeId" : "8797",
-    "scheduledDurationMinutes" : 46,
     "serviceType" : "T"
   },
   {
@@ -38197,7 +38215,7 @@
     "id" : "8800-1",
     "originStopId" : "8250",
     "routeId" : "8800",
-    "scheduledDurationMinutes" : 53,
+    "scheduledDurationMinutes" : 52,
     "serviceType" : "T"
   },
   {
@@ -38207,7 +38225,7 @@
     "id" : "8800-2",
     "originStopId" : "1284",
     "routeId" : "8800",
-    "scheduledDurationMinutes" : 53,
+    "scheduledDurationMinutes" : 52,
     "sectionFareTiers" : [
       {
         "boardingStopSequence" : 12,
@@ -38223,7 +38241,7 @@
     "id" : "8801-1",
     "originStopId" : "8250",
     "routeId" : "8801",
-    "scheduledDurationMinutes" : 55,
+    "scheduledDurationMinutes" : 50,
     "serviceType" : "T"
   },
   {
