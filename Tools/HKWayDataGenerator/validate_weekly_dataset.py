@@ -30,6 +30,41 @@ def check_floor(name, previous, current):
         raise ValueError(f"{name}: suspicious drop from {previous} to {current}")
 
 
+def fares(journey):
+    full = journey.get("adultFullFareCents")
+    if full is not None and (type(full) is not int or full < 0):
+        raise ValueError(f"journeys: invalid full fare on {journey['id']}")
+    rows = journey.get("sectionFareTiers")
+    if rows is not None and not isinstance(rows, list):
+        raise ValueError(f"journeys: invalid section fares on {journey['id']}")
+    tiers = {}
+    for row in rows or []:
+        sequence, cents = row["boardingStopSequence"], row["fareCents"]
+        if (type(sequence) is not int or sequence < 0 or sequence in tiers
+                or type(cents) is not int or cents < 0):
+            raise ValueError(f"journeys: invalid or duplicate section fare on {journey['id']}")
+        tiers[sequence] = cents
+    return full, tiers
+
+
+def check_fare_changes(previous, current):
+    old_journeys = {row["id"]: row for row in previous}
+    changed = []
+    for row in current:
+        new_full, new_tiers = fares(row)
+        old = old_journeys.get(row["id"])
+        if old is None:
+            continue
+        old_full, old_tiers = fares(old)
+        if (old_full is not None and new_full is None) or old_tiers.keys() - new_tiers.keys():
+            raise ValueError(f"journeys: fare data disappeared on {row['id']}")
+        same_service = all(old.get(key) == row.get(key) and row.get(key) is not None
+                           for key in ("routeId", "direction", "originStopId", "destinationStopId", "serviceType"))
+        if same_service and (old_full, old_tiers) != (new_full, new_tiers):
+            changed.append(row["id"])
+    return changed
+
+
 def validate(baseline, staged):
     tables = {}
     for name, keys in TABLES.items():
@@ -62,18 +97,33 @@ def validate(baseline, staged):
 
     manifest = read(staged, "dataset_info")
     previous_manifest = read(baseline, "dataset_info")
-    expected_keys = {"version", "generatedAt"}
-    if "fareDataUpdatedAt" in previous_manifest:
-        expected_keys.add("fareDataUpdatedAt")
-    if not isinstance(manifest, dict) or manifest.keys() != expected_keys:
+    required_keys = {"version", "generatedAt"}
+    fare_key = "fareDataUpdatedAt"
+    if (not isinstance(manifest, dict)
+            or not required_keys <= manifest.keys() <= (required_keys | {fare_key})):
         raise ValueError("dataset_info: incompatible manifest keys")
-    if manifest.get("fareDataUpdatedAt") != previous_manifest.get("fareDataUpdatedAt"):
-        raise ValueError("dataset_info: fareDataUpdatedAt must be preserved")
     if not re.fullmatch(r"\d{4}\.\d{2}\.\d{2}", manifest["version"]):
         raise ValueError("dataset_info: incompatible version format")
+    if not isinstance(manifest["generatedAt"], str):
+        raise ValueError("dataset_info: invalid generation timestamp")
     generated = datetime.fromisoformat(manifest["generatedAt"].replace("Z", "+00:00"))
     if generated.tzinfo is None or generated.strftime("%Y.%m.%d") != manifest["version"]:
         raise ValueError("dataset_info: inconsistent generation timestamp")
+
+    changed_fares = check_fare_changes(read(baseline, "journeys"), tables["journeys"])
+    if fare_key in manifest:
+        value = manifest[fare_key]
+        if not isinstance(value, str) or value != previous_manifest.get(fare_key):
+            raise ValueError("dataset_info: fareDataUpdatedAt cannot be introduced or overwritten here")
+        updated = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if updated.tzinfo is None or updated > generated:
+            raise ValueError("dataset_info: invalid fare update timestamp")
+        if changed_fares:
+            raise ValueError("dataset_info: fareDataUpdatedAt cannot be carried forward after a verified fare change")
+    elif fare_key in previous_manifest:
+        if not changed_fares:
+            raise ValueError("dataset_info: fareDataUpdatedAt disappeared without a verified fare change")
+        print(f"dataset_info: fare update date omitted after fare changes on {len(changed_fares)} existing journeys")
 
 
 if __name__ == "__main__":
