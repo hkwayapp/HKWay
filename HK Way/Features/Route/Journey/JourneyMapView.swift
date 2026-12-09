@@ -25,14 +25,32 @@ struct JourneyMapView: View {
         MapAppPreference.appleMaps.rawValue
 
     let journey: JourneyEntity
+    var highlightedStopID: String?
+    var onSelectStop: ((JourneyStopEntity) -> Void)?
 
-    @State
-    private var shapeCoordinates:
-        [CLLocationCoordinate2D] = []
+    init(
+        journey: JourneyEntity,
+        highlightedStopID: String? = nil,
+        onSelectStop: ((JourneyStopEntity) -> Void)? = nil
+    ) {
+        self.journey = journey
+        self.highlightedStopID = highlightedStopID
+        self.onSelectStop = onSelectStop
+    }
+
+    private struct MapJourneyShape {
+        let journeyID: String
+        let coordinates: [CLLocationCoordinate2D]
+    }
+
+    @State private var mapShape: MapJourneyShape?
 
     @State
     private var operatorStopCoordinates:
         [Int: CLLocationCoordinate2D] = [:]
+
+    @State
+    private var cameraPosition: MapCameraPosition = .automatic
 
     private var orderedStops: [JourneyStopEntity] {
         journey.journeyStops.sorted {
@@ -44,83 +62,6 @@ struct JourneyMapView: View {
         orderedStops.compactMap { journeyStop in
             stopCoordinate(for: journeyStop)
         }
-    }
-
-    private var pathCoordinates:
-        [CLLocationCoordinate2D] {
-
-        shapeCoordinates.isEmpty
-            ? coordinates
-            : alignedShapeCoordinates
-    }
-
-    private var alignedShapeCoordinates:
-        [CLLocationCoordinate2D] {
-
-        var result = shapeCoordinates
-        var searchStartIndex = result.startIndex
-
-        for stopCoordinate in coordinates {
-            guard searchStartIndex < result.endIndex else {
-                break
-            }
-
-            let remainingIndices = result.indices[
-                searchStartIndex...
-            ]
-
-            guard let nearestIndex = remainingIndices.min(
-                by: {
-                    coordinateDistance(
-                        from: result[$0],
-                        to: stopCoordinate
-                    ) < coordinateDistance(
-                        from: result[$1],
-                        to: stopCoordinate
-                    )
-                }
-            ) else {
-                continue
-            }
-
-            guard coordinateDistance(
-                from: result[nearestIndex],
-                to: stopCoordinate
-            ) <= 120 else {
-                continue
-            }
-
-            let insertionIndex = result.index(
-                after: nearestIndex
-            )
-            result.insert(
-                stopCoordinate,
-                at: insertionIndex
-            )
-            searchStartIndex = insertionIndex
-        }
-
-        return result
-    }
-
-    private func coordinateDistance(
-        from first: CLLocationCoordinate2D,
-        to second: CLLocationCoordinate2D
-    ) -> CLLocationDistance {
-        let latitudeMeters =
-            (first.latitude - second.latitude) *
-            111_132
-        let averageLatitude =
-            (first.latitude + second.latitude) / 2
-        let longitudeMeters =
-            (first.longitude - second.longitude) *
-            111_320 *
-            cos(averageLatitude * .pi / 180)
-
-        return hypot(
-            latitudeMeters,
-            longitudeMeters
-        )
     }
 
     // MARK: - Circular Journey
@@ -181,11 +122,23 @@ struct JourneyMapView: View {
         )
     }
 
+    private var initialMapPosition: MapCameraPosition {
+        guard let highlightedStopID,
+              let highlightedStop = orderedStops.first(where: {
+                  $0.id == highlightedStopID
+              }),
+              let coordinate = stopCoordinate(for: highlightedStop) else {
+            return mapPosition
+        }
+
+        return .region(focusedRegion(around: coordinate))
+    }
+
     // MARK: - Body
 
     var body: some View {
         Map(
-            initialPosition: mapPosition,
+            position: $cameraPosition,
             interactionModes: [
                 .pan,
                 .zoom,
@@ -195,9 +148,9 @@ struct JourneyMapView: View {
 
             // MARK: Journey Path
 
-            if pathCoordinates.count >= 2 {
+            if let mapShape, mapShape.journeyID == journey.id {
                 MapPolyline(
-                    coordinates: pathCoordinates
+                    coordinates: mapShape.coordinates
                 )
                 .stroke(
                     .blue,
@@ -242,7 +195,12 @@ struct JourneyMapView: View {
                             "Start / End",
                             coordinate: coordinate
                         ) {
-                            CircularEndpointAnnotation()
+                            stopAnnotationButton(for: journeyStop) {
+                                CircularEndpointAnnotation(
+                                    stopCode: journeyStop.publicStopCode,
+                                    isHighlighted: journeyStop.id == highlightedStopID
+                                )
+                            }
                         }
 
                     } else if isCircularJourney && isLast {
@@ -256,11 +214,15 @@ struct JourneyMapView: View {
                             "Start",
                             coordinate: coordinate
                         ) {
-                            EndpointAnnotation(
-                                title: "Start",
-                                sequence: journeyStop.sequence,
-                                systemImage: "play.circle.fill"
-                            )
+                            stopAnnotationButton(for: journeyStop) {
+                                EndpointAnnotation(
+                                    title: "Start",
+                                    sequence: journeyStop.sequence,
+                                    stopCode: journeyStop.publicStopCode,
+                                    systemImage: "play.circle.fill",
+                                    isHighlighted: journeyStop.id == highlightedStopID
+                                )
+                            }
                         }
 
                     } else if isLast {
@@ -269,19 +231,31 @@ struct JourneyMapView: View {
                             "End",
                             coordinate: coordinate
                         ) {
-                            EndpointAnnotation(
-                                title: "End",
-                                sequence: journeyStop.sequence,
-                                systemImage: "flag.circle.fill"
-                            )
+                            stopAnnotationButton(for: journeyStop) {
+                                EndpointAnnotation(
+                                    title: "End",
+                                    sequence: journeyStop.sequence,
+                                    stopCode: journeyStop.publicStopCode,
+                                    systemImage: "flag.circle.fill",
+                                    isHighlighted: journeyStop.id == highlightedStopID
+                                )
+                            }
                         }
 
                     } else {
 
-                        Marker(
+                        Annotation(
                             "\(journeyStop.sequence). \(stop.displayName(for: transitLanguage))",
                             coordinate: coordinate
-                        )
+                        ) {
+                            stopAnnotationButton(for: journeyStop) {
+                                IntermediateStopAnnotation(
+                                    sequence: journeyStop.sequence,
+                                    stopCode: journeyStop.publicStopCode,
+                                    isHighlighted: journeyStop.id == highlightedStopID
+                                )
+                            }
+                        }
                     }
                 }
             }
@@ -291,6 +265,7 @@ struct JourneyMapView: View {
         )
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
+            SidebarMenuToolbarItem()
             ToolbarItem(placement: .topBarTrailing) {
                 if let externalMapURL {
                     Button {
@@ -309,25 +284,100 @@ struct JourneyMapView: View {
             }
         }
         .task(id: journey.id) {
+            cameraPosition = initialMapPosition
+            mapShape = nil
+            operatorStopCoordinates = [:]
             loadOperatorStopCoordinates()
 
-            do {
-                let shape = try await
-                    JourneyShapeStore.shared.shape(
-                        for: journey.id
-                    )
+            if let highlightedStopID,
+               let highlightedStop = orderedStops.first(where: {
+                   $0.id == highlightedStopID
+               }),
+               let coordinate = stopCoordinate(for: highlightedStop) {
+                cameraPosition = .region(focusedRegion(around: coordinate))
+            }
 
-                shapeCoordinates = shape?.coordinates
-                    .map {
-                        CLLocationCoordinate2D(
-                            latitude: $0.latitude,
-                            longitude: $0.longitude
-                        )
-                    } ?? []
-            } catch {
-                shapeCoordinates = []
+            let journeyID = journey.id
+            // The shape belongs to this exact journey, including direction and service variant.
+            // Stop coordinates are for markers only.
+            guard let shape = try? await JourneyShapeStore.shared.shape(for: journeyID),
+                  !Task.isCancelled else { return }
+            let path = shape.coordinates.map {
+                CLLocationCoordinate2D(latitude: $0.latitude, longitude: $0.longitude)
+            }
+            guard let first = path.first,
+                  path.allSatisfy({ CLLocationCoordinate2DIsValid($0) && ($0.latitude != 0 || $0.longitude != 0) }),
+                  path.contains(where: { $0.latitude != first.latitude || $0.longitude != first.longitude })
+            else { return }
+            mapShape = MapJourneyShape(journeyID: journeyID, coordinates: path)
+        }
+        .onChange(of: highlightedStopID) { _, newStopID in
+            guard let newStopID,
+                  let highlightedStop = orderedStops.first(where: {
+                      $0.id == newStopID
+                  }),
+                  let coordinate = stopCoordinate(for: highlightedStop) else {
+                return
+            }
+
+            withAnimation(.easeInOut(duration: 0.35)) {
+                cameraPosition = .region(focusedRegion(around: coordinate))
             }
         }
+        .ignoresSafeArea(edges: .bottom)
+    }
+
+    private func stopAnnotationButton<Content: View>(
+        for journeyStop: JourneyStopEntity,
+        @ViewBuilder content: () -> Content
+    ) -> some View {
+        Button {
+            focusMap(on: journeyStop)
+            onSelectStop?(journeyStop)
+        } label: {
+            content()
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(
+            journeyStop.stop?.displayName(for: transitLanguage)
+                ?? "Stop \(journeyStop.sequence)"
+        )
+        .accessibilityHint(
+            onSelectStop == nil
+                ? "Focus map on this stop"
+                : "Show ETA for this stop"
+        )
+    }
+
+    private func focusMap(on journeyStop: JourneyStopEntity) {
+        guard let coordinate = stopCoordinate(for: journeyStop) else { return }
+        withAnimation(.easeInOut(duration: 0.35)) {
+            cameraPosition = .region(
+                focusedRegion(around: coordinate)
+            )
+        }
+    }
+
+    private func focusedRegion(
+        around coordinate: CLLocationCoordinate2D
+    ) -> MKCoordinateRegion {
+        let diameter: CLLocationDistance = 280
+        let latitudeDelta = diameter / 111_132
+        let longitudeScale = max(
+            cos(coordinate.latitude * .pi / 180),
+            0.01
+        )
+        let longitudeDelta = diameter / (111_320 * longitudeScale)
+
+        return MKCoordinateRegion(
+            // R3.1 dedicated full-screen map: center on the stop (no stop-sheet clearance).
+            center: coordinate,
+            span: MKCoordinateSpan(
+                latitudeDelta: latitudeDelta,
+                longitudeDelta: longitudeDelta
+            )
+        )
     }
 
     private func stopCoordinate(
@@ -510,19 +560,49 @@ struct JourneyMapView: View {
 }
 
 
+// MARK: - Stop Annotation
+
+private struct IntermediateStopAnnotation: View {
+    let sequence: Int
+    let stopCode: String?
+    let isHighlighted: Bool
+
+    var body: some View {
+        HStack(spacing: 4) {
+            Text("\(sequence)")
+                .font(.caption2.bold())
+                .foregroundStyle(.white)
+                .frame(width: 28, height: 28)
+                .background(isHighlighted ? Color.red : Color.blue, in: Circle())
+                .overlay {
+                    Circle().stroke(.white, lineWidth: 2)
+                }
+
+            if let stopCode, !stopCode.isEmpty {
+                StopCodeAnnotationLabel(code: stopCode)
+            }
+        }
+        .shadow(color: .black.opacity(0.25), radius: 3, y: 2)
+    }
+}
+
+
 // MARK: - Endpoint Annotation
 
 private struct EndpointAnnotation: View {
 
     let title: LocalizedStringKey
     let sequence: Int
+    let stopCode: String?
     let systemImage: String
+    let isHighlighted: Bool
 
     var body: some View {
         VStack(spacing: 2) {
 
             Image(systemName: systemImage)
                 .font(.title2)
+                .foregroundStyle(isHighlighted ? Color.red : Color.accentColor)
 
             Text(title)
                 .font(.caption2)
@@ -531,6 +611,10 @@ private struct EndpointAnnotation: View {
             Text("\(sequence)")
                 .font(.caption2)
                 .foregroundStyle(.secondary)
+
+            if let stopCode, !stopCode.isEmpty {
+                StopCodeAnnotationLabel(code: stopCode)
+            }
         }
     }
 }
@@ -540,6 +624,9 @@ private struct EndpointAnnotation: View {
 
 private struct CircularEndpointAnnotation: View {
 
+    let stopCode: String?
+    let isHighlighted: Bool
+
     var body: some View {
         VStack(spacing: 2) {
 
@@ -547,10 +634,31 @@ private struct CircularEndpointAnnotation: View {
                 systemName: "arrow.trianglehead.2.clockwise.circle.fill"
             )
             .font(.title2)
+            .foregroundStyle(isHighlighted ? Color.red : Color.accentColor)
 
             Text("Start / End")
                 .font(.caption2)
                 .fontWeight(.semibold)
+
+            if let stopCode, !stopCode.isEmpty {
+                StopCodeAnnotationLabel(code: stopCode)
+            }
         }
+    }
+}
+
+private struct StopCodeAnnotationLabel: View {
+    let code: String
+
+    var body: some View {
+        Text(verbatim: code)
+            .font(.caption2.bold())
+            .foregroundStyle(.primary)
+            .padding(.horizontal, 5)
+            .padding(.vertical, 2)
+            .background(.regularMaterial, in: Capsule())
+            .overlay {
+                Capsule().stroke(Color.primary.opacity(0.18), lineWidth: 0.5)
+            }
     }
 }
